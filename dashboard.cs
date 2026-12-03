@@ -168,7 +168,27 @@ namespace Olvarra_Capstone
 
 
 
+        private void openeditprofile_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(currentUsername))
+            {
+                MessageBox.Show("Unable to identify the currently logged-in user.", "Session Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return;
+            }
 
+            using (EditProfile profileForm = new EditProfile(currentUsername))
+            {
+                if (profileForm.ShowDialog() == DialogResult.OK)
+                {
+
+                    currentUsername = profileForm.UpdatedUsername;
+                    adminlabel.Text = currentUsername;
+                    adminlabel.Refresh();
+                }
+            }
+
+            adminlabel.Refresh();
+        }
 
 
 

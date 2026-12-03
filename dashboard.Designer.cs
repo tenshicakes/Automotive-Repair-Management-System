@@ -33,7 +33,7 @@
             this.navbar = new System.Windows.Forms.Panel();
             this.logoandusercont = new System.Windows.Forms.Panel();
             this.rolelabel = new ReaLTaiizor.Controls.FoxBigLabel();
-            this.materialCard5 = new ReaLTaiizor.Controls.MaterialCard();
+            this.openeditprofile = new ReaLTaiizor.Controls.MaterialCard();
             this.adminlabel = new ReaLTaiizor.Controls.FoxBigLabel();
             this.logoutbtn = new ReaLTaiizor.Controls.FoxButton();
             this.btncontainer = new System.Windows.Forms.Panel();
@@ -45,10 +45,13 @@
             this.main_cont = new System.Windows.Forms.Panel();
             this.homecontainer = new System.Windows.Forms.Panel();
             this.editinventorybtn = new ReaLTaiizor.Controls.FoxButton();
-            this.materialCard3 = new ReaLTaiizor.Controls.MaterialCard();
+            this.editprofile = new ReaLTaiizor.Controls.MaterialCard();
             this.inventorygrid = new System.Windows.Forms.DataGridView();
             this.foxBigLabel9 = new ReaLTaiizor.Controls.FoxBigLabel();
             this.materialCard2 = new ReaLTaiizor.Controls.MaterialCard();
+            this.materialCard6 = new ReaLTaiizor.Controls.MaterialCard();
+            this.settime = new System.Windows.Forms.Label();
+            this.setdate = new System.Windows.Forms.Label();
             this.unpaidjobcounter = new ReaLTaiizor.Controls.DungeonTextBox();
             this.viewunpaidjob = new ReaLTaiizor.Controls.FoxButton();
             this.foxBigLabel7 = new ReaLTaiizor.Controls.FoxBigLabel();
@@ -115,18 +118,16 @@
             this.label5 = new System.Windows.Forms.Label();
             this.rgstrnewlabel = new System.Windows.Forms.Label();
             this.clocktimer = new System.Windows.Forms.Timer(this.components);
-            this.settime = new System.Windows.Forms.Label();
-            this.setdate = new System.Windows.Forms.Label();
-            this.materialCard6 = new ReaLTaiizor.Controls.MaterialCard();
             this.navbar.SuspendLayout();
             this.logoandusercont.SuspendLayout();
-            this.materialCard5.SuspendLayout();
+            this.openeditprofile.SuspendLayout();
             this.btncontainer.SuspendLayout();
             this.main_cont.SuspendLayout();
             this.homecontainer.SuspendLayout();
-            this.materialCard3.SuspendLayout();
+            this.editprofile.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.inventorygrid)).BeginInit();
             this.materialCard2.SuspendLayout();
+            this.materialCard6.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.materialCard1.SuspendLayout();
@@ -145,7 +146,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
             this.rgstrnewcontainer.SuspendLayout();
-            this.materialCard6.SuspendLayout();
             this.SuspendLayout();
             // 
             // navbar
@@ -166,7 +166,7 @@
             this.logoandusercont.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.logoandusercont.Controls.Add(this.rolelabel);
-            this.logoandusercont.Controls.Add(this.materialCard5);
+            this.logoandusercont.Controls.Add(this.openeditprofile);
             this.logoandusercont.Location = new System.Drawing.Point(3, 437);
             this.logoandusercont.Name = "logoandusercont";
             this.logoandusercont.Size = new System.Drawing.Size(176, 153);
@@ -185,19 +185,20 @@
             this.rolelabel.TabIndex = 8;
             this.rolelabel.Text = "Role:";
             // 
-            // materialCard5
+            // openeditprofile
             // 
-            this.materialCard5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.materialCard5.Controls.Add(this.adminlabel);
-            this.materialCard5.Depth = 0;
-            this.materialCard5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.materialCard5.Location = new System.Drawing.Point(8, 103);
-            this.materialCard5.Margin = new System.Windows.Forms.Padding(14);
-            this.materialCard5.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.materialCard5.Name = "materialCard5";
-            this.materialCard5.Padding = new System.Windows.Forms.Padding(14);
-            this.materialCard5.Size = new System.Drawing.Size(158, 44);
-            this.materialCard5.TabIndex = 10;
+            this.openeditprofile.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.openeditprofile.Controls.Add(this.adminlabel);
+            this.openeditprofile.Depth = 0;
+            this.openeditprofile.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.openeditprofile.Location = new System.Drawing.Point(8, 103);
+            this.openeditprofile.Margin = new System.Windows.Forms.Padding(14);
+            this.openeditprofile.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.openeditprofile.Name = "openeditprofile";
+            this.openeditprofile.Padding = new System.Windows.Forms.Padding(14);
+            this.openeditprofile.Size = new System.Drawing.Size(158, 44);
+            this.openeditprofile.TabIndex = 10;
+            this.openeditprofile.Click += new System.EventHandler(this.openeditprofile_Click);
             // 
             // adminlabel
             // 
@@ -213,6 +214,7 @@
             this.adminlabel.Size = new System.Drawing.Size(134, 29);
             this.adminlabel.TabIndex = 7;
             this.adminlabel.Text = "Administrator";
+            this.adminlabel.Click += new System.EventHandler(this.openeditprofile_Click);
             // 
             // logoutbtn
             // 
@@ -385,7 +387,7 @@
             // 
             this.homecontainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(113)))), ((int)(((byte)(107)))), ((int)(((byte)(109)))));
             this.homecontainer.Controls.Add(this.editinventorybtn);
-            this.homecontainer.Controls.Add(this.materialCard3);
+            this.homecontainer.Controls.Add(this.editprofile);
             this.homecontainer.Controls.Add(this.foxBigLabel9);
             this.homecontainer.Controls.Add(this.materialCard2);
             this.homecontainer.Controls.Add(this.foxBigLabel8);
@@ -425,20 +427,20 @@
             this.editinventorybtn.Text = "Edit Inventory";
             this.editinventorybtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.editinventorybtn_Click);
             // 
-            // materialCard3
+            // editprofile
             // 
-            this.materialCard3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.materialCard3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.materialCard3.Controls.Add(this.inventorygrid);
-            this.materialCard3.Depth = 0;
-            this.materialCard3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.materialCard3.Location = new System.Drawing.Point(688, 484);
-            this.materialCard3.Margin = new System.Windows.Forms.Padding(14);
-            this.materialCard3.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.materialCard3.Name = "materialCard3";
-            this.materialCard3.Padding = new System.Windows.Forms.Padding(7);
-            this.materialCard3.Size = new System.Drawing.Size(411, 155);
-            this.materialCard3.TabIndex = 10;
+            this.editprofile.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.editprofile.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.editprofile.Controls.Add(this.inventorygrid);
+            this.editprofile.Depth = 0;
+            this.editprofile.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.editprofile.Location = new System.Drawing.Point(688, 484);
+            this.editprofile.Margin = new System.Windows.Forms.Padding(14);
+            this.editprofile.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.editprofile.Name = "editprofile";
+            this.editprofile.Padding = new System.Windows.Forms.Padding(7);
+            this.editprofile.Size = new System.Drawing.Size(411, 155);
+            this.editprofile.TabIndex = 10;
             // 
             // inventorygrid
             // 
@@ -499,6 +501,46 @@
             this.materialCard2.Padding = new System.Windows.Forms.Padding(14);
             this.materialCard2.Size = new System.Drawing.Size(904, 118);
             this.materialCard2.TabIndex = 23;
+            // 
+            // materialCard6
+            // 
+            this.materialCard6.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.materialCard6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.materialCard6.Controls.Add(this.settime);
+            this.materialCard6.Controls.Add(this.setdate);
+            this.materialCard6.Depth = 0;
+            this.materialCard6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.materialCard6.Location = new System.Drawing.Point(662, 11);
+            this.materialCard6.Margin = new System.Windows.Forms.Padding(14);
+            this.materialCard6.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.materialCard6.Name = "materialCard6";
+            this.materialCard6.Padding = new System.Windows.Forms.Padding(14);
+            this.materialCard6.Size = new System.Drawing.Size(233, 100);
+            this.materialCard6.TabIndex = 26;
+            // 
+            // settime
+            // 
+            this.settime.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.settime.AutoSize = true;
+            this.settime.Font = new System.Drawing.Font("Candara", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.settime.Location = new System.Drawing.Point(10, 15);
+            this.settime.Name = "settime";
+            this.settime.Size = new System.Drawing.Size(60, 23);
+            this.settime.TabIndex = 24;
+            this.settime.Text = "label8";
+            this.settime.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // setdate
+            // 
+            this.setdate.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.setdate.AutoSize = true;
+            this.setdate.Font = new System.Drawing.Font("Candara", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.setdate.Location = new System.Drawing.Point(10, 57);
+            this.setdate.Name = "setdate";
+            this.setdate.Size = new System.Drawing.Size(60, 23);
+            this.setdate.TabIndex = 25;
+            this.setdate.Text = "label8";
+            this.setdate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // unpaidjobcounter
             // 
@@ -1632,46 +1674,6 @@
             this.clocktimer.Interval = 1000;
             this.clocktimer.Tick += new System.EventHandler(this.clocktimer_Tick);
             // 
-            // settime
-            // 
-            this.settime.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.settime.AutoSize = true;
-            this.settime.Font = new System.Drawing.Font("Candara", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.settime.Location = new System.Drawing.Point(10, 15);
-            this.settime.Name = "settime";
-            this.settime.Size = new System.Drawing.Size(60, 23);
-            this.settime.TabIndex = 24;
-            this.settime.Text = "label8";
-            this.settime.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // setdate
-            // 
-            this.setdate.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.setdate.AutoSize = true;
-            this.setdate.Font = new System.Drawing.Font("Candara", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.setdate.Location = new System.Drawing.Point(10, 57);
-            this.setdate.Name = "setdate";
-            this.setdate.Size = new System.Drawing.Size(60, 23);
-            this.setdate.TabIndex = 25;
-            this.setdate.Text = "label8";
-            this.setdate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // materialCard6
-            // 
-            this.materialCard6.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.materialCard6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.materialCard6.Controls.Add(this.settime);
-            this.materialCard6.Controls.Add(this.setdate);
-            this.materialCard6.Depth = 0;
-            this.materialCard6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.materialCard6.Location = new System.Drawing.Point(662, 11);
-            this.materialCard6.Margin = new System.Windows.Forms.Padding(14);
-            this.materialCard6.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.materialCard6.Name = "materialCard6";
-            this.materialCard6.Padding = new System.Windows.Forms.Padding(14);
-            this.materialCard6.Size = new System.Drawing.Size(233, 100);
-            this.materialCard6.TabIndex = 26;
-            // 
             // dashboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -1690,13 +1692,15 @@
             this.Load += new System.EventHandler(this.dashboard_Load);
             this.navbar.ResumeLayout(false);
             this.logoandusercont.ResumeLayout(false);
-            this.materialCard5.ResumeLayout(false);
+            this.openeditprofile.ResumeLayout(false);
             this.btncontainer.ResumeLayout(false);
             this.main_cont.ResumeLayout(false);
             this.homecontainer.ResumeLayout(false);
-            this.materialCard3.ResumeLayout(false);
+            this.editprofile.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.inventorygrid)).EndInit();
             this.materialCard2.ResumeLayout(false);
+            this.materialCard6.ResumeLayout(false);
+            this.materialCard6.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.materialCard1.ResumeLayout(false);
@@ -1717,8 +1721,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
             this.rgstrnewcontainer.ResumeLayout(false);
             this.rgstrnewcontainer.PerformLayout();
-            this.materialCard6.ResumeLayout(false);
-            this.materialCard6.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -1788,7 +1790,7 @@
         private System.Windows.Forms.PictureBox pictureBox2;
         private ReaLTaiizor.Controls.FoxBigLabel foxBigLabel9;
         private ReaLTaiizor.Controls.FoxButton addvehiclebtn;
-        private ReaLTaiizor.Controls.MaterialCard materialCard3;
+        private ReaLTaiizor.Controls.MaterialCard editprofile;
         private System.Windows.Forms.DataGridView inventorygrid;
         private ReaLTaiizor.Controls.FoxButton editinventorybtn;
         private System.Windows.Forms.PictureBox pictureBox4;
@@ -1808,7 +1810,7 @@
         private ReaLTaiizor.Controls.FoxBigLabel foxBigLabel11;
         private System.Windows.Forms.Panel logoandusercont;
         private ReaLTaiizor.Controls.FoxBigLabel rolelabel;
-        private ReaLTaiizor.Controls.MaterialCard materialCard5;
+        private ReaLTaiizor.Controls.MaterialCard openeditprofile;
         private System.Windows.Forms.Timer clocktimer;
         private System.Windows.Forms.Label setdate;
         private System.Windows.Forms.Label settime;
