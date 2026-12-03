@@ -20,6 +20,7 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Text.RegularExpressions;
 
 using WinPanel = System.Windows.Forms.Panel;
 
@@ -35,6 +36,11 @@ namespace Olvarra_Capstone
             currentUserRole = role;
             currentUsername = username;
             clocktimer.Start();
+            phonenum_txtbox.KeyPress += PhoneNum_KeyPress;
+            phonenum_txtbox.TextChanged += PhoneNum_TextChanged;
+
+            fname_txtbox.KeyPress += FullName_KeyPress;
+            fname_txtbox.TextChanged += FullName_TextChanged;
         }
 
         private void dashboard_Load(object sender, EventArgs e) 
@@ -147,6 +153,7 @@ namespace Olvarra_Capstone
 
         private void RBAC()
         {
+
             if (currentUserRole == "Secretary")
             {
                 editinventorybtn.Visible = false;
@@ -163,6 +170,12 @@ namespace Olvarra_Capstone
                 accbtn.Visible = false;
                 viewunpaidjob.Enabled = false;
                 viewfinishjob.Enabled = false;
+            }
+
+            else if (currentUserRole == "Owner")
+            {
+                accbtn.Visible = false;
+
             }
         }
 
@@ -406,6 +419,96 @@ namespace Olvarra_Capstone
             ShowPanel(rgstrcontainer);
         }
 
+        // ==========================================
+        // PHONE NUMBER: DIGITS ONLY, MAX 11 CHARS
+        // ==========================================
+        private void PhoneNum_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (char.IsControl(e.KeyChar)) return;
+
+            // Check if text is highlighted so users can still overwrite selected digits at 11 chars
+            int selectionLength = 0;
+            foreach (Control child in phonenum_txtbox.Controls)
+            {
+                if (child is TextBox innerTb)
+                {
+                    selectionLength = innerTb.SelectionLength;
+                    break;
+                }
+            }
+
+            if (e.KeyChar < '0' || e.KeyChar > '9' || (phonenum_txtbox.Text.Length - selectionLength) >= 11)
+            {
+                e.Handled = true;
+            }
+        }
+
+        private void PhoneNum_TextChanged(object sender, EventArgs e)
+        {
+            StringBuilder sb = new StringBuilder();
+            foreach (char c in phonenum_txtbox.Text)
+            {
+                if (c >= '0' && c <= '9' && sb.Length < 11)
+                {
+                    sb.Append(c);
+                }
+            }
+
+            string clean = sb.ToString();
+            if (phonenum_txtbox.Text != clean)
+            {
+                phonenum_txtbox.Text = clean;
+                SetCursorToEnd(phonenum_txtbox);
+            }
+        }
+
+        // ==========================================
+        // FULL NAME: LETTERS (INCLUDING Ñ/ñ) & NAME PUNCTUATION ONLY
+        // ==========================================
+        private void FullName_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            if (char.IsControl(e.KeyChar)) return;
+
+            string allowedSymbols = " .'-";
+            if (!char.IsLetter(e.KeyChar) && !allowedSymbols.Contains(e.KeyChar.ToString()))
+            {
+                e.Handled = true;
+            }
+        }
+
+        private void FullName_TextChanged(object sender, EventArgs e)
+        {
+            string allowedSymbols = " .'-";
+            StringBuilder sb = new StringBuilder();
+
+            foreach (char c in fname_txtbox.Text)
+            {
+                if (char.IsLetter(c) || allowedSymbols.Contains(c.ToString()))
+                {
+                    sb.Append(c);
+                }
+            }
+
+            string clean = sb.ToString();
+            if (fname_txtbox.Text != clean)
+            {
+                fname_txtbox.Text = clean;
+                SetCursorToEnd(fname_txtbox);
+            }
+        }
+
+        
+        private void SetCursorToEnd(Control dungeonBox)
+        {
+            foreach (Control child in dungeonBox.Controls)
+            {
+                if (child is TextBox innerTextBox)
+                {
+                    innerTextBox.SelectionStart = innerTextBox.Text.Length;
+                    break;
+                }
+            }
+        }
 
         private void registervhctn_Click(object sender, EventArgs e)
         {
@@ -421,26 +524,34 @@ namespace Olvarra_Capstone
                 return;
             }
 
+           
+            if (!phone.All(char.IsDigit) || phone.Length > 11)
+            {
+                MessageBox.Show("Phone number must contain digits only and be at most 11 digits long.", "Invalid Phone Number", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                phonenum_txtbox.Focus();
+                return;
+            }
+
             string combinedQuery = @"
-        BEGIN TRY
-            BEGIN TRANSACTION;
+    BEGIN TRY
+        BEGIN TRANSACTION;
 
-            DECLARE @NewCustomerID INT;
+        DECLARE @NewCustomerID INT;
 
-            INSERT INTO CustomerInfo (FullName, PhoneNumber, Address) 
-            VALUES (@FullName, @PhoneNumber, @Address);
+        INSERT INTO CustomerInfo (FullName, PhoneNumber, Address) 
+        VALUES (@FullName, @PhoneNumber, @Address);
 
-            SET @NewCustomerID = SCOPE_IDENTITY();
+        SET @NewCustomerID = SCOPE_IDENTITY();
 
-            INSERT INTO VehicleInfo (CustomerID, VehicleModel, PlateNumber) 
-            VALUES (@NewCustomerID, @VehicleModel, @PlateNumber);
+        INSERT INTO VehicleInfo (CustomerID, VehicleModel, PlateNumber) 
+        VALUES (@NewCustomerID, @VehicleModel, @PlateNumber);
 
-            COMMIT TRANSACTION;
-        END TRY
-        BEGIN CATCH
-            ROLLBACK TRANSACTION;
-            THROW;
-        END CATCH";
+        COMMIT TRANSACTION;
+    END TRY
+    BEGIN CATCH
+        ROLLBACK TRANSACTION;
+        THROW;
+    END CATCH";
 
             SqlParameter[] parameters = {
         new SqlParameter("@FullName", fullName),
@@ -459,7 +570,6 @@ namespace Olvarra_Capstone
             }
             catch (Exception ex)
             {
-
                 if (ex.Message.Contains("Violation of UNIQUE KEY constraint") || ex.Message.Contains("PlateNumber"))
                 {
                     MessageBox.Show("This plate number is already registered in the system.", "Duplicate Plate", MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -925,7 +1035,7 @@ namespace Olvarra_Capstone
                             cxTable.AddCell(new Cell().Add(new Paragraph(DateTime.Now.ToString("MMMM dd, yyyy h:mm tt"))).SetBorder(Border.NO_BORDER));
 
                             document.Add(cxTable);
-                            document.Add(new Paragraph(new string('_', 80)).SetMarginBottom(15));
+                            document.Add(new Paragraph(new string('_', 78)).SetMarginBottom(15));
 
                             // ==========================================
                             // SECTION 2: VEHICLE & SERVICE LOGS LOOP
@@ -1006,7 +1116,7 @@ namespace Olvarra_Capstone
                             // ==========================================
                             // SECTION 3: SUMMARY & FOOTER
                             // ==========================================
-                            document.Add(new Paragraph(new string('_', 80)).SetMarginBottom(5));
+                            document.Add(new Paragraph(new string('_', 78)).SetMarginBottom(5));
 
                             document.Add(new Paragraph($"GRAND TOTAL: PHP {grandTotal:N2}")
                                 .SetTextAlignment(TextAlignment.RIGHT)
@@ -1060,14 +1170,29 @@ namespace Olvarra_Capstone
 
         private void LoadUsersToGrid()
         {
-            string query = @"Select UserID, Username, Password, Role from Users";
-            DataTable dt = DatabaseHelper.GetTable(query);
-            usergrid.DataSource = dt;
-            usergrid.Columns["Password"].Visible = false;
-            usergrid.Columns["UserID"].HeaderText = "User ID";
-            usergrid.Columns["Username"].HeaderText = "Username";
-            usergrid.Columns["Role"].HeaderText = "Role";
+            try
+            {
+                string query = "SELECT UserID, Username, Password, Role FROM Users WHERE Username <> @CurrentUser";
+                SqlParameter[] parameters = new SqlParameter[]
+                {
+            new SqlParameter("@CurrentUser", currentUsername?.Trim() ?? "")
+                };
 
+                DataTable dt = DatabaseHelper.GetTable(query, parameters);
+                usergrid.DataSource = dt;
+
+                if (usergrid.Columns.Count > 0)
+                {
+                    usergrid.Columns["Password"].Visible = false;
+                    usergrid.Columns["UserID"].HeaderText = "User ID";
+                    usergrid.Columns["Username"].HeaderText = "Username";
+                    usergrid.Columns["Role"].HeaderText = "Role";
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error loading users: " + ex.Message, "Database Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void SetupUserGridStyle()
