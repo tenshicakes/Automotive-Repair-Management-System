@@ -195,12 +195,12 @@
             this.role_combo.FormattingEnabled = true;
             this.role_combo.HoverSelectionColor = System.Drawing.Color.Gray;
             this.role_combo.IntegralHeight = false;
-            this.role_combo.ItemHeight = 20;
+            this.role_combo.ItemHeight = 40;
             this.role_combo.Location = new System.Drawing.Point(12, 427);
             this.role_combo.MaxDropDownItems = 4;
             this.role_combo.MinimumSize = new System.Drawing.Size(243, 0);
             this.role_combo.Name = "role_combo";
-            this.role_combo.Size = new System.Drawing.Size(243, 26);
+            this.role_combo.Size = new System.Drawing.Size(243, 46);
             this.role_combo.StartIndex = 0;
             this.role_combo.TabIndex = 39;
             // 
