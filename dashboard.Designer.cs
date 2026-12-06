@@ -49,15 +49,17 @@
             this.inventorygrid = new System.Windows.Forms.DataGridView();
             this.foxBigLabel9 = new ReaLTaiizor.Controls.FoxBigLabel();
             this.materialCard2 = new ReaLTaiizor.Controls.MaterialCard();
+            this.materialCard10 = new ReaLTaiizor.Controls.MaterialCard();
+            this.unpaidjobcounter = new ReaLTaiizor.Controls.BigLabel();
+            this.viewunpaidjob = new ReaLTaiizor.Controls.FoxButton();
+            this.viewfinishjob = new ReaLTaiizor.Controls.FoxButton();
+            this.materialCard9 = new ReaLTaiizor.Controls.MaterialCard();
+            this.finishedjobcounter = new ReaLTaiizor.Controls.BigLabel();
             this.materialCard6 = new ReaLTaiizor.Controls.MaterialCard();
             this.settime = new System.Windows.Forms.Label();
             this.setdate = new System.Windows.Forms.Label();
-            this.unpaidjobcounter = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.viewunpaidjob = new ReaLTaiizor.Controls.FoxButton();
             this.foxBigLabel7 = new ReaLTaiizor.Controls.FoxBigLabel();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
-            this.finishjobcounter = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.viewfinishjob = new ReaLTaiizor.Controls.FoxButton();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.foxBigLabel3 = new ReaLTaiizor.Controls.FoxBigLabel();
             this.foxBigLabel8 = new ReaLTaiizor.Controls.FoxBigLabel();
@@ -69,6 +71,37 @@
             this.pendingjobgrid = new System.Windows.Forms.DataGridView();
             this.foxBigLabel1 = new ReaLTaiizor.Controls.FoxBigLabel();
             this.foxBigLabel5 = new ReaLTaiizor.Controls.FoxBigLabel();
+            this.rgstrcontainer = new System.Windows.Forms.Panel();
+            this.materialCard5 = new ReaLTaiizor.Controls.MaterialCard();
+            this.pictureBox4 = new System.Windows.Forms.PictureBox();
+            this.label7 = new System.Windows.Forms.Label();
+            this.materialCard3 = new ReaLTaiizor.Controls.MaterialCard();
+            this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.label6 = new System.Windows.Forms.Label();
+            this.rgstrnewcontainer = new System.Windows.Forms.Panel();
+            this.materialCard8 = new ReaLTaiizor.Controls.MaterialCard();
+            this.label2 = new System.Windows.Forms.Label();
+            this.fname_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.address_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.phonenum_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.label4 = new System.Windows.Forms.Label();
+            this.materialCard7 = new ReaLTaiizor.Controls.MaterialCard();
+            this.label5 = new System.Windows.Forms.Label();
+            this.vhclmodel_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.label1 = new System.Windows.Forms.Label();
+            this.platenum_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
+            this.registervhcbtn = new ReaLTaiizor.Controls.FoxButton();
+            this.rgstrnewlabel = new System.Windows.Forms.Label();
+            this.accscontainer = new System.Windows.Forms.Panel();
+            this.adduserbtn = new ReaLTaiizor.Controls.FoxButton();
+            this.deleteuserbtn = new ReaLTaiizor.Controls.FoxButton();
+            this.foxBigLabel11 = new ReaLTaiizor.Controls.FoxBigLabel();
+            this.foxBigLabel10 = new ReaLTaiizor.Controls.FoxBigLabel();
+            this.edituserbtn = new ReaLTaiizor.Controls.FoxButton();
+            this.materialCard4 = new ReaLTaiizor.Controls.MaterialCard();
+            this.usergrid = new System.Windows.Forms.DataGridView();
+            this.foxBigLabel2 = new ReaLTaiizor.Controls.FoxBigLabel();
             this.srvclgscontainer = new System.Windows.Forms.Panel();
             this.reportbtn = new ReaLTaiizor.Controls.FoxButton();
             this.searchresultscontainer = new ReaLTaiizor.Controls.MaterialCard();
@@ -80,44 +113,18 @@
             this.foxLabel4 = new ReaLTaiizor.Controls.FoxLabel();
             this.cxdetailsgrid = new System.Windows.Forms.DataGridView();
             this.foxLabel3 = new ReaLTaiizor.Controls.FoxLabel();
-            this.foxLabel2 = new ReaLTaiizor.Controls.FoxLabel();
             this.foxLabel1 = new ReaLTaiizor.Controls.FoxLabel();
             this.searchbtn = new ReaLTaiizor.Controls.FoxButton();
             this.search_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.accscontainer = new System.Windows.Forms.Panel();
-            this.adduserbtn = new ReaLTaiizor.Controls.FoxButton();
-            this.deleteuserbtn = new ReaLTaiizor.Controls.FoxButton();
-            this.foxBigLabel11 = new ReaLTaiizor.Controls.FoxBigLabel();
-            this.foxBigLabel10 = new ReaLTaiizor.Controls.FoxBigLabel();
-            this.edituserbtn = new ReaLTaiizor.Controls.FoxButton();
-            this.materialCard4 = new ReaLTaiizor.Controls.MaterialCard();
-            this.usergrid = new System.Windows.Forms.DataGridView();
-            this.foxBigLabel2 = new ReaLTaiizor.Controls.FoxBigLabel();
             this.cstmrscontainer = new System.Windows.Forms.Panel();
             this.finishedjobgrid = new ReaLTaiizor.Controls.MaterialCard();
             this.customeraccsgrid = new System.Windows.Forms.DataGridView();
             this.cxsearchbtn = new ReaLTaiizor.Controls.FoxButton();
             this.cxsearch_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
             this.foxBigLabel4 = new ReaLTaiizor.Controls.FoxBigLabel();
-            this.rgstrcontainer = new System.Windows.Forms.Panel();
-            this.label7 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.pictureBox4 = new System.Windows.Forms.PictureBox();
-            this.pictureBox3 = new System.Windows.Forms.PictureBox();
-            this.rgstrnewcontainer = new System.Windows.Forms.Panel();
-            this.registervhcbtn = new ReaLTaiizor.Controls.FoxButton();
-            this.address_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.label4 = new System.Windows.Forms.Label();
-            this.platenum_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.vhclmodel_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.label1 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.phonenum_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.fname_txtbox = new ReaLTaiizor.Controls.DungeonTextBox();
-            this.label5 = new System.Windows.Forms.Label();
-            this.rgstrnewlabel = new System.Windows.Forms.Label();
             this.clocktimer = new System.Windows.Forms.Timer(this.components);
+            this.materialCard11 = new ReaLTaiizor.Controls.MaterialCard();
+            this.materialCard12 = new ReaLTaiizor.Controls.MaterialCard();
             this.navbar.SuspendLayout();
             this.logoandusercont.SuspendLayout();
             this.openeditprofile.SuspendLayout();
@@ -127,25 +134,33 @@
             this.editprofile.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.inventorygrid)).BeginInit();
             this.materialCard2.SuspendLayout();
+            this.materialCard10.SuspendLayout();
+            this.materialCard9.SuspendLayout();
             this.materialCard6.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.materialCard1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pendingjobgrid)).BeginInit();
+            this.rgstrcontainer.SuspendLayout();
+            this.materialCard5.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
+            this.materialCard3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
+            this.rgstrnewcontainer.SuspendLayout();
+            this.materialCard8.SuspendLayout();
+            this.materialCard7.SuspendLayout();
+            this.accscontainer.SuspendLayout();
+            this.materialCard4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.usergrid)).BeginInit();
             this.srvclgscontainer.SuspendLayout();
             this.searchresultscontainer.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.vhclsownedgrid)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.cxdetailsgrid)).BeginInit();
-            this.accscontainer.SuspendLayout();
-            this.materialCard4.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.usergrid)).BeginInit();
             this.cstmrscontainer.SuspendLayout();
             this.finishedjobgrid.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.customeraccsgrid)).BeginInit();
-            this.rgstrcontainer.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
-            this.rgstrnewcontainer.SuspendLayout();
+            this.materialCard11.SuspendLayout();
+            this.materialCard12.SuspendLayout();
             this.SuspendLayout();
             // 
             // navbar
@@ -372,11 +387,11 @@
             // 
             // main_cont
             // 
+            this.main_cont.Controls.Add(this.srvclgscontainer);
+            this.main_cont.Controls.Add(this.rgstrcontainer);
             this.main_cont.Controls.Add(this.accscontainer);
             this.main_cont.Controls.Add(this.homecontainer);
-            this.main_cont.Controls.Add(this.srvclgscontainer);
             this.main_cont.Controls.Add(this.cstmrscontainer);
-            this.main_cont.Controls.Add(this.rgstrcontainer);
             this.main_cont.Dock = System.Windows.Forms.DockStyle.Fill;
             this.main_cont.Location = new System.Drawing.Point(0, 0);
             this.main_cont.Name = "main_cont";
@@ -419,10 +434,10 @@
             this.editinventorybtn.EnabledCalc = true;
             this.editinventorybtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
             this.editinventorybtn.ForeColor = System.Drawing.Color.White;
-            this.editinventorybtn.Location = new System.Drawing.Point(944, 437);
+            this.editinventorybtn.Location = new System.Drawing.Point(910, 583);
             this.editinventorybtn.Name = "editinventorybtn";
             this.editinventorybtn.OverColor = System.Drawing.Color.Black;
-            this.editinventorybtn.Size = new System.Drawing.Size(155, 39);
+            this.editinventorybtn.Size = new System.Drawing.Size(189, 39);
             this.editinventorybtn.TabIndex = 27;
             this.editinventorybtn.Text = "Edit Inventory";
             this.editinventorybtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.editinventorybtn_Click);
@@ -434,7 +449,7 @@
             this.editprofile.Controls.Add(this.inventorygrid);
             this.editprofile.Depth = 0;
             this.editprofile.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.editprofile.Location = new System.Drawing.Point(688, 484);
+            this.editprofile.Location = new System.Drawing.Point(688, 418);
             this.editprofile.Margin = new System.Windows.Forms.Padding(14);
             this.editprofile.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             this.editprofile.Name = "editprofile";
@@ -471,10 +486,10 @@
             this.foxBigLabel9.ForeColor = System.Drawing.Color.White;
             this.foxBigLabel9.Line = ReaLTaiizor.Controls.FoxBigLabel.Direction.Bottom;
             this.foxBigLabel9.LineColor = System.Drawing.Color.Transparent;
-            this.foxBigLabel9.Location = new System.Drawing.Point(688, 448);
+            this.foxBigLabel9.Location = new System.Drawing.Point(688, 590);
             this.foxBigLabel9.Margin = new System.Windows.Forms.Padding(3, 3, 3, 1);
             this.foxBigLabel9.Name = "foxBigLabel9";
-            this.foxBigLabel9.Size = new System.Drawing.Size(259, 28);
+            this.foxBigLabel9.Size = new System.Drawing.Size(216, 28);
             this.foxBigLabel9.TabIndex = 24;
             this.foxBigLabel9.Text = "Items in the Inventory";
             // 
@@ -483,13 +498,13 @@
             this.materialCard2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.materialCard2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.materialCard2.Controls.Add(this.materialCard6);
-            this.materialCard2.Controls.Add(this.unpaidjobcounter);
+            this.materialCard2.Controls.Add(this.materialCard10);
             this.materialCard2.Controls.Add(this.viewunpaidjob);
+            this.materialCard2.Controls.Add(this.viewfinishjob);
+            this.materialCard2.Controls.Add(this.materialCard9);
+            this.materialCard2.Controls.Add(this.materialCard6);
             this.materialCard2.Controls.Add(this.foxBigLabel7);
             this.materialCard2.Controls.Add(this.pictureBox2);
-            this.materialCard2.Controls.Add(this.finishjobcounter);
-            this.materialCard2.Controls.Add(this.viewfinishjob);
             this.materialCard2.Controls.Add(this.pictureBox1);
             this.materialCard2.Controls.Add(this.foxBigLabel3);
             this.materialCard2.Depth = 0;
@@ -501,6 +516,100 @@
             this.materialCard2.Padding = new System.Windows.Forms.Padding(14);
             this.materialCard2.Size = new System.Drawing.Size(904, 118);
             this.materialCard2.TabIndex = 23;
+            // 
+            // materialCard10
+            // 
+            this.materialCard10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.materialCard10.Controls.Add(this.unpaidjobcounter);
+            this.materialCard10.Depth = 0;
+            this.materialCard10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.materialCard10.Location = new System.Drawing.Point(464, 42);
+            this.materialCard10.Margin = new System.Windows.Forms.Padding(14);
+            this.materialCard10.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.materialCard10.Name = "materialCard10";
+            this.materialCard10.Padding = new System.Windows.Forms.Padding(14);
+            this.materialCard10.Size = new System.Drawing.Size(186, 36);
+            this.materialCard10.TabIndex = 28;
+            // 
+            // unpaidjobcounter
+            // 
+            this.unpaidjobcounter.AutoSize = true;
+            this.unpaidjobcounter.BackColor = System.Drawing.Color.Transparent;
+            this.unpaidjobcounter.Font = new System.Drawing.Font("Candara", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.unpaidjobcounter.ForeColor = System.Drawing.Color.Black;
+            this.unpaidjobcounter.Location = new System.Drawing.Point(6, 5);
+            this.unpaidjobcounter.Name = "unpaidjobcounter";
+            this.unpaidjobcounter.Size = new System.Drawing.Size(20, 23);
+            this.unpaidjobcounter.TabIndex = 1;
+            this.unpaidjobcounter.Text = "0";
+            // 
+            // viewunpaidjob
+            // 
+            this.viewunpaidjob.BackColor = System.Drawing.Color.Transparent;
+            this.viewunpaidjob.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(8)))), ((int)(((byte)(28)))));
+            this.viewunpaidjob.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(193)))), ((int)(((byte)(193)))), ((int)(((byte)(193)))));
+            this.viewunpaidjob.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.viewunpaidjob.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
+            this.viewunpaidjob.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
+            this.viewunpaidjob.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
+            this.viewunpaidjob.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
+            this.viewunpaidjob.EnabledCalc = true;
+            this.viewunpaidjob.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.viewunpaidjob.ForeColor = System.Drawing.Color.White;
+            this.viewunpaidjob.Location = new System.Drawing.Point(464, 81);
+            this.viewunpaidjob.Name = "viewunpaidjob";
+            this.viewunpaidjob.OverColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(8)))), ((int)(((byte)(28)))));
+            this.viewunpaidjob.Size = new System.Drawing.Size(186, 30);
+            this.viewunpaidjob.TabIndex = 29;
+            this.viewunpaidjob.Text = "View";
+            this.viewunpaidjob.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.viewunpaidjob_Click);
+            // 
+            // viewfinishjob
+            // 
+            this.viewfinishjob.BackColor = System.Drawing.Color.Transparent;
+            this.viewfinishjob.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(8)))), ((int)(((byte)(28)))));
+            this.viewfinishjob.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(193)))), ((int)(((byte)(193)))), ((int)(((byte)(193)))));
+            this.viewfinishjob.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.viewfinishjob.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
+            this.viewfinishjob.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
+            this.viewfinishjob.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
+            this.viewfinishjob.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
+            this.viewfinishjob.EnabledCalc = true;
+            this.viewfinishjob.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.viewfinishjob.ForeColor = System.Drawing.Color.White;
+            this.viewfinishjob.Location = new System.Drawing.Point(117, 81);
+            this.viewfinishjob.Name = "viewfinishjob";
+            this.viewfinishjob.OverColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(8)))), ((int)(((byte)(28)))));
+            this.viewfinishjob.Size = new System.Drawing.Size(186, 30);
+            this.viewfinishjob.TabIndex = 28;
+            this.viewfinishjob.Text = "View";
+            this.viewfinishjob.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.viewfinishjob_Click);
+            // 
+            // materialCard9
+            // 
+            this.materialCard9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.materialCard9.Controls.Add(this.finishedjobcounter);
+            this.materialCard9.Depth = 0;
+            this.materialCard9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.materialCard9.Location = new System.Drawing.Point(117, 42);
+            this.materialCard9.Margin = new System.Windows.Forms.Padding(14);
+            this.materialCard9.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.materialCard9.Name = "materialCard9";
+            this.materialCard9.Padding = new System.Windows.Forms.Padding(14);
+            this.materialCard9.Size = new System.Drawing.Size(186, 36);
+            this.materialCard9.TabIndex = 27;
+            // 
+            // finishedjobcounter
+            // 
+            this.finishedjobcounter.AutoSize = true;
+            this.finishedjobcounter.BackColor = System.Drawing.Color.Transparent;
+            this.finishedjobcounter.Font = new System.Drawing.Font("Candara", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.finishedjobcounter.ForeColor = System.Drawing.Color.Black;
+            this.finishedjobcounter.Location = new System.Drawing.Point(5, 5);
+            this.finishedjobcounter.Name = "finishedjobcounter";
+            this.finishedjobcounter.Size = new System.Drawing.Size(20, 23);
+            this.finishedjobcounter.TabIndex = 0;
+            this.finishedjobcounter.Text = "0";
             // 
             // materialCard6
             // 
@@ -525,9 +634,9 @@
             this.settime.Font = new System.Drawing.Font("Candara", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.settime.Location = new System.Drawing.Point(10, 15);
             this.settime.Name = "settime";
-            this.settime.Size = new System.Drawing.Size(60, 23);
+            this.settime.Size = new System.Drawing.Size(50, 23);
             this.settime.TabIndex = 24;
-            this.settime.Text = "label8";
+            this.settime.Text = "xxxx";
             this.settime.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // setdate
@@ -537,50 +646,10 @@
             this.setdate.Font = new System.Drawing.Font("Candara", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.setdate.Location = new System.Drawing.Point(10, 57);
             this.setdate.Name = "setdate";
-            this.setdate.Size = new System.Drawing.Size(60, 23);
+            this.setdate.Size = new System.Drawing.Size(50, 23);
             this.setdate.TabIndex = 25;
-            this.setdate.Text = "label8";
+            this.setdate.Text = "xxxx";
             this.setdate.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // unpaidjobcounter
-            // 
-            this.unpaidjobcounter.BackColor = System.Drawing.Color.Transparent;
-            this.unpaidjobcounter.BorderColor = System.Drawing.Color.Transparent;
-            this.unpaidjobcounter.EdgeColor = System.Drawing.Color.White;
-            this.unpaidjobcounter.Font = new System.Drawing.Font("Candara", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.unpaidjobcounter.ForeColor = System.Drawing.Color.Black;
-            this.unpaidjobcounter.Location = new System.Drawing.Point(475, 46);
-            this.unpaidjobcounter.Margin = new System.Windows.Forms.Padding(3, 3, 3, 25);
-            this.unpaidjobcounter.MaxLength = 32767;
-            this.unpaidjobcounter.Multiline = false;
-            this.unpaidjobcounter.Name = "unpaidjobcounter";
-            this.unpaidjobcounter.ReadOnly = true;
-            this.unpaidjobcounter.Size = new System.Drawing.Size(155, 30);
-            this.unpaidjobcounter.TabIndex = 23;
-            this.unpaidjobcounter.Text = "123";
-            this.unpaidjobcounter.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.unpaidjobcounter.UseSystemPasswordChar = false;
-            // 
-            // viewunpaidjob
-            // 
-            this.viewunpaidjob.BackColor = System.Drawing.Color.Transparent;
-            this.viewunpaidjob.BaseColor = System.Drawing.Color.White;
-            this.viewunpaidjob.BorderColor = System.Drawing.Color.Transparent;
-            this.viewunpaidjob.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.viewunpaidjob.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
-            this.viewunpaidjob.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
-            this.viewunpaidjob.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
-            this.viewunpaidjob.DownColor = System.Drawing.Color.White;
-            this.viewunpaidjob.EnabledCalc = true;
-            this.viewunpaidjob.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.viewunpaidjob.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(8)))), ((int)(((byte)(28)))));
-            this.viewunpaidjob.Location = new System.Drawing.Point(475, 80);
-            this.viewunpaidjob.Name = "viewunpaidjob";
-            this.viewunpaidjob.OverColor = System.Drawing.Color.White;
-            this.viewunpaidjob.Size = new System.Drawing.Size(155, 28);
-            this.viewunpaidjob.TabIndex = 21;
-            this.viewunpaidjob.Text = "View";
-            this.viewunpaidjob.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.viewunpaidjob_Click);
             // 
             // foxBigLabel7
             // 
@@ -605,46 +674,6 @@
             this.pictureBox2.TabIndex = 21;
             this.pictureBox2.TabStop = false;
             // 
-            // finishjobcounter
-            // 
-            this.finishjobcounter.BackColor = System.Drawing.Color.Transparent;
-            this.finishjobcounter.BorderColor = System.Drawing.Color.Transparent;
-            this.finishjobcounter.EdgeColor = System.Drawing.Color.White;
-            this.finishjobcounter.Font = new System.Drawing.Font("Candara", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.finishjobcounter.ForeColor = System.Drawing.Color.Black;
-            this.finishjobcounter.Location = new System.Drawing.Point(129, 48);
-            this.finishjobcounter.Margin = new System.Windows.Forms.Padding(3, 3, 3, 25);
-            this.finishjobcounter.MaxLength = 32767;
-            this.finishjobcounter.Multiline = false;
-            this.finishjobcounter.Name = "finishjobcounter";
-            this.finishjobcounter.ReadOnly = true;
-            this.finishjobcounter.Size = new System.Drawing.Size(155, 30);
-            this.finishjobcounter.TabIndex = 20;
-            this.finishjobcounter.Text = "123";
-            this.finishjobcounter.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.finishjobcounter.UseSystemPasswordChar = false;
-            // 
-            // viewfinishjob
-            // 
-            this.viewfinishjob.BackColor = System.Drawing.Color.Transparent;
-            this.viewfinishjob.BaseColor = System.Drawing.Color.White;
-            this.viewfinishjob.BorderColor = System.Drawing.Color.Transparent;
-            this.viewfinishjob.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.viewfinishjob.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
-            this.viewfinishjob.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
-            this.viewfinishjob.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
-            this.viewfinishjob.DownColor = System.Drawing.Color.White;
-            this.viewfinishjob.EnabledCalc = true;
-            this.viewfinishjob.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.viewfinishjob.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(8)))), ((int)(((byte)(28)))));
-            this.viewfinishjob.Location = new System.Drawing.Point(129, 80);
-            this.viewfinishjob.Name = "viewfinishjob";
-            this.viewfinishjob.OverColor = System.Drawing.Color.White;
-            this.viewfinishjob.Size = new System.Drawing.Size(155, 28);
-            this.viewfinishjob.TabIndex = 19;
-            this.viewfinishjob.Text = "View";
-            this.viewfinishjob.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.viewfinishjob_Click);
-            // 
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
@@ -664,9 +693,9 @@
             this.foxBigLabel3.LineColor = System.Drawing.Color.Transparent;
             this.foxBigLabel3.Location = new System.Drawing.Point(116, 9);
             this.foxBigLabel3.Name = "foxBigLabel3";
-            this.foxBigLabel3.Size = new System.Drawing.Size(236, 28);
+            this.foxBigLabel3.Size = new System.Drawing.Size(187, 28);
             this.foxBigLabel3.TabIndex = 4;
-            this.foxBigLabel3.Text = "Finished Job Orders";
+            this.foxBigLabel3.Text = "Job Order History";
             // 
             // foxBigLabel8
             // 
@@ -732,7 +761,7 @@
             this.foxBigLabel6.ForeColor = System.Drawing.Color.White;
             this.foxBigLabel6.Line = ReaLTaiizor.Controls.FoxBigLabel.Direction.Bottom;
             this.foxBigLabel6.LineColor = System.Drawing.Color.Transparent;
-            this.foxBigLabel6.Location = new System.Drawing.Point(193, 204);
+            this.foxBigLabel6.Location = new System.Drawing.Point(384, 207);
             this.foxBigLabel6.Margin = new System.Windows.Forms.Padding(3, 3, 3, 1);
             this.foxBigLabel6.Name = "foxBigLabel6";
             this.foxBigLabel6.Size = new System.Drawing.Size(379, 28);
@@ -741,7 +770,6 @@
             // 
             // updatejobbtn
             // 
-            this.updatejobbtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.updatejobbtn.BackColor = System.Drawing.Color.Transparent;
             this.updatejobbtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
             this.updatejobbtn.BorderColor = System.Drawing.Color.Transparent;
@@ -753,10 +781,10 @@
             this.updatejobbtn.EnabledCalc = true;
             this.updatejobbtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
             this.updatejobbtn.ForeColor = System.Drawing.Color.White;
-            this.updatejobbtn.Location = new System.Drawing.Point(914, 192);
+            this.updatejobbtn.Location = new System.Drawing.Point(193, 181);
             this.updatejobbtn.Name = "updatejobbtn";
             this.updatejobbtn.OverColor = System.Drawing.Color.Black;
-            this.updatejobbtn.Size = new System.Drawing.Size(185, 40);
+            this.updatejobbtn.Size = new System.Drawing.Size(185, 51);
             this.updatejobbtn.TabIndex = 13;
             this.updatejobbtn.Text = "Update";
             this.updatejobbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.updatejobbtn_Click);
@@ -806,7 +834,7 @@
             this.foxBigLabel1.ForeColor = System.Drawing.Color.White;
             this.foxBigLabel1.Line = ReaLTaiizor.Controls.FoxBigLabel.Direction.Bottom;
             this.foxBigLabel1.LineColor = System.Drawing.Color.Transparent;
-            this.foxBigLabel1.Location = new System.Drawing.Point(193, 172);
+            this.foxBigLabel1.Location = new System.Drawing.Point(384, 181);
             this.foxBigLabel1.Margin = new System.Windows.Forms.Padding(3, 3, 3, 1);
             this.foxBigLabel1.Name = "foxBigLabel1";
             this.foxBigLabel1.Size = new System.Drawing.Size(232, 28);
@@ -822,292 +850,359 @@
             this.foxBigLabel5.LineColor = System.Drawing.Color.Transparent;
             this.foxBigLabel5.Location = new System.Drawing.Point(193, 9);
             this.foxBigLabel5.Name = "foxBigLabel5";
-            this.foxBigLabel5.Size = new System.Drawing.Size(271, 31);
+            this.foxBigLabel5.Size = new System.Drawing.Size(215, 31);
             this.foxBigLabel5.TabIndex = 1;
             this.foxBigLabel5.Text = "Dashboard Overview";
             // 
-            // srvclgscontainer
+            // rgstrcontainer
             // 
-            this.srvclgscontainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(113)))), ((int)(((byte)(107)))), ((int)(((byte)(109)))));
-            this.srvclgscontainer.Controls.Add(this.reportbtn);
-            this.srvclgscontainer.Controls.Add(this.searchresultscontainer);
-            this.srvclgscontainer.Controls.Add(this.foxLabel2);
-            this.srvclgscontainer.Controls.Add(this.foxLabel1);
-            this.srvclgscontainer.Controls.Add(this.searchbtn);
-            this.srvclgscontainer.Controls.Add(this.search_txtbox);
-            this.srvclgscontainer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.srvclgscontainer.Location = new System.Drawing.Point(0, 0);
-            this.srvclgscontainer.Name = "srvclgscontainer";
-            this.srvclgscontainer.Size = new System.Drawing.Size(1111, 652);
-            this.srvclgscontainer.TabIndex = 15;
+            this.rgstrcontainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(113)))), ((int)(((byte)(107)))), ((int)(((byte)(109)))));
+            this.rgstrcontainer.Controls.Add(this.materialCard5);
+            this.rgstrcontainer.Controls.Add(this.materialCard3);
+            this.rgstrcontainer.Controls.Add(this.rgstrnewcontainer);
+            this.rgstrcontainer.Controls.Add(this.rgstrnewlabel);
+            this.rgstrcontainer.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.rgstrcontainer.Location = new System.Drawing.Point(0, 0);
+            this.rgstrcontainer.Name = "rgstrcontainer";
+            this.rgstrcontainer.Size = new System.Drawing.Size(1111, 652);
+            this.rgstrcontainer.TabIndex = 3;
+            this.rgstrcontainer.Paint += new System.Windows.Forms.PaintEventHandler(this.rgstrcontainer_Paint);
             // 
-            // reportbtn
+            // materialCard5
             // 
-            this.reportbtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.reportbtn.BackColor = System.Drawing.Color.Transparent;
-            this.reportbtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
-            this.reportbtn.BorderColor = System.Drawing.Color.Transparent;
-            this.reportbtn.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.reportbtn.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
-            this.reportbtn.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
-            this.reportbtn.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
-            this.reportbtn.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
-            this.reportbtn.EnabledCalc = true;
-            this.reportbtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.reportbtn.ForeColor = System.Drawing.Color.White;
-            this.reportbtn.Location = new System.Drawing.Point(892, 88);
-            this.reportbtn.Name = "reportbtn";
-            this.reportbtn.OverColor = System.Drawing.Color.Black;
-            this.reportbtn.Size = new System.Drawing.Size(196, 36);
-            this.reportbtn.TabIndex = 5;
-            this.reportbtn.Text = "Generate Report";
-            this.reportbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.reportbtn_Click);
+            this.materialCard5.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.materialCard5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.materialCard5.Controls.Add(this.pictureBox4);
+            this.materialCard5.Controls.Add(this.label7);
+            this.materialCard5.Depth = 0;
+            this.materialCard5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.materialCard5.Location = new System.Drawing.Point(193, 311);
+            this.materialCard5.Margin = new System.Windows.Forms.Padding(14);
+            this.materialCard5.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.materialCard5.Name = "materialCard5";
+            this.materialCard5.Padding = new System.Windows.Forms.Padding(14);
+            this.materialCard5.Size = new System.Drawing.Size(236, 222);
+            this.materialCard5.TabIndex = 16;
             // 
-            // searchresultscontainer
+            // pictureBox4
             // 
-            this.searchresultscontainer.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
+            this.pictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox4.Image")));
+            this.pictureBox4.Location = new System.Drawing.Point(19, 23);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(196, 154);
+            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox4.TabIndex = 12;
+            this.pictureBox4.TabStop = false;
+            this.pictureBox4.Click += new System.EventHandler(this.pictureBox4_Click);
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.BackColor = System.Drawing.Color.Transparent;
+            this.label7.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.label7.ForeColor = System.Drawing.Color.Black;
+            this.label7.Location = new System.Drawing.Point(22, 184);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(191, 26);
+            this.label7.TabIndex = 14;
+            this.label7.Text = "Vehicle Information";
+            // 
+            // materialCard3
+            // 
+            this.materialCard3.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.materialCard3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.materialCard3.Controls.Add(this.pictureBox3);
+            this.materialCard3.Controls.Add(this.label6);
+            this.materialCard3.Depth = 0;
+            this.materialCard3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.materialCard3.Location = new System.Drawing.Point(193, 61);
+            this.materialCard3.Margin = new System.Windows.Forms.Padding(14);
+            this.materialCard3.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.materialCard3.Name = "materialCard3";
+            this.materialCard3.Padding = new System.Windows.Forms.Padding(14);
+            this.materialCard3.Size = new System.Drawing.Size(236, 222);
+            this.materialCard3.TabIndex = 15;
+            // 
+            // pictureBox3
+            // 
+            this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
+            this.pictureBox3.Location = new System.Drawing.Point(19, 22);
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.Size = new System.Drawing.Size(196, 154);
+            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox3.TabIndex = 11;
+            this.pictureBox3.TabStop = false;
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.BackColor = System.Drawing.Color.Transparent;
+            this.label6.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.Black;
+            this.label6.Location = new System.Drawing.Point(9, 186);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(215, 26);
+            this.label6.TabIndex = 13;
+            this.label6.Text = "Customer Information";
+            // 
+            // rgstrnewcontainer
+            // 
+            this.rgstrnewcontainer.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.rgstrnewcontainer.BackColor = System.Drawing.Color.Transparent;
+            this.rgstrnewcontainer.Controls.Add(this.materialCard8);
+            this.rgstrnewcontainer.Controls.Add(this.materialCard7);
+            this.rgstrnewcontainer.Controls.Add(this.registervhcbtn);
+            this.rgstrnewcontainer.Location = new System.Drawing.Point(431, 55);
+            this.rgstrnewcontainer.Name = "rgstrnewcontainer";
+            this.rgstrnewcontainer.Padding = new System.Windows.Forms.Padding(7);
+            this.rgstrnewcontainer.Size = new System.Drawing.Size(668, 591);
+            this.rgstrnewcontainer.TabIndex = 0;
+            this.rgstrnewcontainer.Paint += new System.Windows.Forms.PaintEventHandler(this.rgstrnewcontainer_Paint);
+            // 
+            // materialCard8
+            // 
+            this.materialCard8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.materialCard8.Controls.Add(this.label2);
+            this.materialCard8.Controls.Add(this.fname_txtbox);
+            this.materialCard8.Controls.Add(this.label3);
+            this.materialCard8.Controls.Add(this.address_txtbox);
+            this.materialCard8.Controls.Add(this.phonenum_txtbox);
+            this.materialCard8.Controls.Add(this.label4);
+            this.materialCard8.Depth = 0;
+            this.materialCard8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.materialCard8.Location = new System.Drawing.Point(21, 6);
+            this.materialCard8.Margin = new System.Windows.Forms.Padding(14);
+            this.materialCard8.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.materialCard8.Name = "materialCard8";
+            this.materialCard8.Padding = new System.Windows.Forms.Padding(14);
+            this.materialCard8.Size = new System.Drawing.Size(636, 222);
+            this.materialCard8.TabIndex = 8;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.BackColor = System.Drawing.Color.Transparent;
+            this.label2.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.Black;
+            this.label2.Location = new System.Drawing.Point(10, 7);
+            this.label2.Margin = new System.Windows.Forms.Padding(5);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(100, 26);
+            this.label2.TabIndex = 1;
+            this.label2.Text = "Full Name";
+            // 
+            // fname_txtbox
+            // 
+            this.fname_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.searchresultscontainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.searchresultscontainer.Controls.Add(this.addvehiclebtn);
-            this.searchresultscontainer.Controls.Add(this.newjoborderbtn);
-            this.searchresultscontainer.Controls.Add(this.vhcleditinfo);
-            this.searchresultscontainer.Controls.Add(this.cxeditinfo);
-            this.searchresultscontainer.Controls.Add(this.vhclsownedgrid);
-            this.searchresultscontainer.Controls.Add(this.foxLabel4);
-            this.searchresultscontainer.Controls.Add(this.cxdetailsgrid);
-            this.searchresultscontainer.Controls.Add(this.foxLabel3);
-            this.searchresultscontainer.Depth = 0;
-            this.searchresultscontainer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.searchresultscontainer.Location = new System.Drawing.Point(203, 136);
-            this.searchresultscontainer.Margin = new System.Windows.Forms.Padding(14);
-            this.searchresultscontainer.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            this.searchresultscontainer.Name = "searchresultscontainer";
-            this.searchresultscontainer.Padding = new System.Windows.Forms.Padding(14);
-            this.searchresultscontainer.Size = new System.Drawing.Size(885, 460);
-            this.searchresultscontainer.TabIndex = 4;
-            this.searchresultscontainer.Paint += new System.Windows.Forms.PaintEventHandler(this.searchresultscontainer_Paint);
+            this.fname_txtbox.BackColor = System.Drawing.Color.Transparent;
+            this.fname_txtbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.fname_txtbox.EdgeColor = System.Drawing.Color.White;
+            this.fname_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.fname_txtbox.ForeColor = System.Drawing.Color.DimGray;
+            this.fname_txtbox.Location = new System.Drawing.Point(15, 34);
+            this.fname_txtbox.Margin = new System.Windows.Forms.Padding(5);
+            this.fname_txtbox.MaxLength = 32767;
+            this.fname_txtbox.Multiline = false;
+            this.fname_txtbox.Name = "fname_txtbox";
+            this.fname_txtbox.ReadOnly = false;
+            this.fname_txtbox.Size = new System.Drawing.Size(606, 36);
+            this.fname_txtbox.TabIndex = 0;
+            this.fname_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.fname_txtbox.UseSystemPasswordChar = false;
             // 
-            // addvehiclebtn
+            // label3
             // 
-            this.addvehiclebtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.addvehiclebtn.BackColor = System.Drawing.Color.Transparent;
-            this.addvehiclebtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
-            this.addvehiclebtn.BorderColor = System.Drawing.Color.Transparent;
-            this.addvehiclebtn.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.addvehiclebtn.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
-            this.addvehiclebtn.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
-            this.addvehiclebtn.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
-            this.addvehiclebtn.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
-            this.addvehiclebtn.EnabledCalc = true;
-            this.addvehiclebtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.addvehiclebtn.ForeColor = System.Drawing.Color.White;
-            this.addvehiclebtn.Location = new System.Drawing.Point(17, 404);
-            this.addvehiclebtn.Name = "addvehiclebtn";
-            this.addvehiclebtn.OverColor = System.Drawing.Color.Black;
-            this.addvehiclebtn.Size = new System.Drawing.Size(144, 36);
-            this.addvehiclebtn.TabIndex = 11;
-            this.addvehiclebtn.Text = "Add Vehicle +";
-            this.addvehiclebtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.addvehiclebtn_Click);
+            this.label3.AutoSize = true;
+            this.label3.BackColor = System.Drawing.Color.Transparent;
+            this.label3.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.Black;
+            this.label3.Location = new System.Drawing.Point(12, 80);
+            this.label3.Margin = new System.Windows.Forms.Padding(5);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(146, 26);
+            this.label3.TabIndex = 3;
+            this.label3.Text = "Phone Number";
+            this.label3.Click += new System.EventHandler(this.label3_Click);
             // 
-            // newjoborderbtn
+            // address_txtbox
             // 
-            this.newjoborderbtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.newjoborderbtn.BackColor = System.Drawing.Color.Transparent;
-            this.newjoborderbtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(8)))), ((int)(((byte)(28)))));
-            this.newjoborderbtn.BorderColor = System.Drawing.Color.Transparent;
-            this.newjoborderbtn.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.newjoborderbtn.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
-            this.newjoborderbtn.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
-            this.newjoborderbtn.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
-            this.newjoborderbtn.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
-            this.newjoborderbtn.EnabledCalc = true;
-            this.newjoborderbtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.newjoborderbtn.ForeColor = System.Drawing.Color.White;
-            this.newjoborderbtn.Location = new System.Drawing.Point(692, 404);
-            this.newjoborderbtn.Name = "newjoborderbtn";
-            this.newjoborderbtn.OverColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(8)))), ((int)(((byte)(28)))));
-            this.newjoborderbtn.Size = new System.Drawing.Size(176, 36);
-            this.newjoborderbtn.TabIndex = 10;
-            this.newjoborderbtn.Text = "New Job Order";
-            this.newjoborderbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.foxButton2_Click_1);
-            // 
-            // vhcleditinfo
-            // 
-            this.vhcleditinfo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.vhcleditinfo.BackColor = System.Drawing.Color.Transparent;
-            this.vhcleditinfo.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
-            this.vhcleditinfo.BorderColor = System.Drawing.Color.Transparent;
-            this.vhcleditinfo.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.vhcleditinfo.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
-            this.vhcleditinfo.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
-            this.vhcleditinfo.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
-            this.vhcleditinfo.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
-            this.vhcleditinfo.EnabledCalc = true;
-            this.vhcleditinfo.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.vhcleditinfo.ForeColor = System.Drawing.Color.White;
-            this.vhcleditinfo.Location = new System.Drawing.Point(457, 404);
-            this.vhcleditinfo.Name = "vhcleditinfo";
-            this.vhcleditinfo.OverColor = System.Drawing.Color.Black;
-            this.vhcleditinfo.Size = new System.Drawing.Size(229, 36);
-            this.vhcleditinfo.TabIndex = 9;
-            this.vhcleditinfo.Text = "Edit Vehicle Info.";
-            this.vhcleditinfo.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.vhcleditinfo_Click);
-            // 
-            // cxeditinfo
-            // 
-            this.cxeditinfo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.cxeditinfo.BackColor = System.Drawing.Color.Transparent;
-            this.cxeditinfo.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
-            this.cxeditinfo.BorderColor = System.Drawing.Color.Transparent;
-            this.cxeditinfo.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.cxeditinfo.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
-            this.cxeditinfo.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
-            this.cxeditinfo.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
-            this.cxeditinfo.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
-            this.cxeditinfo.EnabledCalc = true;
-            this.cxeditinfo.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.cxeditinfo.ForeColor = System.Drawing.Color.White;
-            this.cxeditinfo.Location = new System.Drawing.Point(641, 16);
-            this.cxeditinfo.Name = "cxeditinfo";
-            this.cxeditinfo.OverColor = System.Drawing.Color.Black;
-            this.cxeditinfo.Size = new System.Drawing.Size(229, 36);
-            this.cxeditinfo.TabIndex = 5;
-            this.cxeditinfo.Text = "Edit Customer Info.";
-            this.cxeditinfo.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.foxButton2_Click);
-            // 
-            // vhclsownedgrid
-            // 
-            this.vhclsownedgrid.AllowUserToAddRows = false;
-            this.vhclsownedgrid.AllowUserToDeleteRows = false;
-            this.vhclsownedgrid.AllowUserToResizeColumns = false;
-            this.vhclsownedgrid.AllowUserToResizeRows = false;
-            this.vhclsownedgrid.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
+            this.address_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.vhclsownedgrid.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.vhclsownedgrid.BackgroundColor = System.Drawing.Color.Gainsboro;
-            this.vhclsownedgrid.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.vhclsownedgrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.vhclsownedgrid.Location = new System.Drawing.Point(17, 194);
-            this.vhclsownedgrid.MultiSelect = false;
-            this.vhclsownedgrid.Name = "vhclsownedgrid";
-            this.vhclsownedgrid.ReadOnly = true;
-            this.vhclsownedgrid.RowHeadersVisible = false;
-            this.vhclsownedgrid.RowHeadersWidth = 51;
-            this.vhclsownedgrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.vhclsownedgrid.Size = new System.Drawing.Size(851, 204);
-            this.vhclsownedgrid.TabIndex = 8;
-            this.vhclsownedgrid.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.vhclsownedgrid_CellContentClick);
-            this.vhclsownedgrid.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.vhclsownedgrid_CellDoubleClick);
+            this.address_txtbox.BackColor = System.Drawing.Color.Transparent;
+            this.address_txtbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.address_txtbox.EdgeColor = System.Drawing.Color.White;
+            this.address_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.address_txtbox.ForeColor = System.Drawing.Color.DimGray;
+            this.address_txtbox.Location = new System.Drawing.Point(15, 174);
+            this.address_txtbox.Margin = new System.Windows.Forms.Padding(5);
+            this.address_txtbox.MaxLength = 32767;
+            this.address_txtbox.Multiline = false;
+            this.address_txtbox.Name = "address_txtbox";
+            this.address_txtbox.ReadOnly = false;
+            this.address_txtbox.Size = new System.Drawing.Size(606, 36);
+            this.address_txtbox.TabIndex = 5;
+            this.address_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.address_txtbox.UseSystemPasswordChar = false;
             // 
-            // foxLabel4
+            // phonenum_txtbox
             // 
-            this.foxLabel4.BackColor = System.Drawing.Color.Transparent;
-            this.foxLabel4.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.foxLabel4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
-            this.foxLabel4.Location = new System.Drawing.Point(17, 165);
-            this.foxLabel4.Name = "foxLabel4";
-            this.foxLabel4.Size = new System.Drawing.Size(188, 23);
-            this.foxLabel4.TabIndex = 7;
-            this.foxLabel4.Text = "Vehicles Owned";
-            // 
-            // cxdetailsgrid
-            // 
-            this.cxdetailsgrid.AllowUserToAddRows = false;
-            this.cxdetailsgrid.AllowUserToDeleteRows = false;
-            this.cxdetailsgrid.AllowUserToResizeColumns = false;
-            this.cxdetailsgrid.AllowUserToResizeRows = false;
-            this.cxdetailsgrid.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.phonenum_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.cxdetailsgrid.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.cxdetailsgrid.BackgroundColor = System.Drawing.Color.Gainsboro;
-            this.cxdetailsgrid.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.cxdetailsgrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.cxdetailsgrid.Location = new System.Drawing.Point(17, 58);
-            this.cxdetailsgrid.Name = "cxdetailsgrid";
-            this.cxdetailsgrid.ReadOnly = true;
-            this.cxdetailsgrid.RowHeadersVisible = false;
-            this.cxdetailsgrid.RowHeadersWidth = 51;
-            this.cxdetailsgrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.cxdetailsgrid.Size = new System.Drawing.Size(851, 94);
-            this.cxdetailsgrid.TabIndex = 6;
+            this.phonenum_txtbox.BackColor = System.Drawing.Color.Transparent;
+            this.phonenum_txtbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.phonenum_txtbox.EdgeColor = System.Drawing.Color.White;
+            this.phonenum_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.phonenum_txtbox.ForeColor = System.Drawing.Color.DimGray;
+            this.phonenum_txtbox.Location = new System.Drawing.Point(15, 106);
+            this.phonenum_txtbox.Margin = new System.Windows.Forms.Padding(5);
+            this.phonenum_txtbox.MaxLength = 32767;
+            this.phonenum_txtbox.Multiline = false;
+            this.phonenum_txtbox.Name = "phonenum_txtbox";
+            this.phonenum_txtbox.ReadOnly = false;
+            this.phonenum_txtbox.Size = new System.Drawing.Size(606, 36);
+            this.phonenum_txtbox.TabIndex = 2;
+            this.phonenum_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.phonenum_txtbox.UseSystemPasswordChar = false;
+            this.phonenum_txtbox.TextChanged += new System.EventHandler(this.dungeonTextBox2_TextChanged);
             // 
-            // foxLabel3
+            // label4
             // 
-            this.foxLabel3.BackColor = System.Drawing.Color.Transparent;
-            this.foxLabel3.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.foxLabel3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
-            this.foxLabel3.Location = new System.Drawing.Point(17, 27);
-            this.foxLabel3.Name = "foxLabel3";
-            this.foxLabel3.Size = new System.Drawing.Size(188, 23);
-            this.foxLabel3.TabIndex = 5;
-            this.foxLabel3.Text = "Customer Details";
-            this.foxLabel3.Click += new System.EventHandler(this.foxLabel3_Click);
+            this.label4.AutoSize = true;
+            this.label4.BackColor = System.Drawing.Color.Transparent;
+            this.label4.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.Black;
+            this.label4.Location = new System.Drawing.Point(10, 148);
+            this.label4.Margin = new System.Windows.Forms.Padding(5);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(85, 26);
+            this.label4.TabIndex = 4;
+            this.label4.Text = "Address";
+            this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
-            // foxLabel2
+            // materialCard7
             // 
-            this.foxLabel2.BackColor = System.Drawing.Color.Transparent;
-            this.foxLabel2.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.foxLabel2.ForeColor = System.Drawing.Color.White;
-            this.foxLabel2.Location = new System.Drawing.Point(203, 101);
-            this.foxLabel2.Name = "foxLabel2";
-            this.foxLabel2.Size = new System.Drawing.Size(75, 23);
-            this.foxLabel2.TabIndex = 3;
-            this.foxLabel2.Text = "Results";
+            this.materialCard7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.materialCard7.Controls.Add(this.label5);
+            this.materialCard7.Controls.Add(this.vhclmodel_txtbox);
+            this.materialCard7.Controls.Add(this.label1);
+            this.materialCard7.Controls.Add(this.platenum_txtbox);
+            this.materialCard7.Depth = 0;
+            this.materialCard7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.materialCard7.Location = new System.Drawing.Point(22, 256);
+            this.materialCard7.Margin = new System.Windows.Forms.Padding(14);
+            this.materialCard7.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.materialCard7.Name = "materialCard7";
+            this.materialCard7.Padding = new System.Windows.Forms.Padding(14);
+            this.materialCard7.Size = new System.Drawing.Size(635, 222);
+            this.materialCard7.TabIndex = 7;
             // 
-            // foxLabel1
+            // label5
             // 
-            this.foxLabel1.BackColor = System.Drawing.Color.Transparent;
-            this.foxLabel1.Font = new System.Drawing.Font("Candara", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.foxLabel1.ForeColor = System.Drawing.Color.White;
-            this.foxLabel1.Location = new System.Drawing.Point(203, 12);
-            this.foxLabel1.Name = "foxLabel1";
-            this.foxLabel1.Size = new System.Drawing.Size(761, 23);
-            this.foxLabel1.TabIndex = 2;
-            this.foxLabel1.Text = "Search a plate number of a customer’s vehicle to view full customer and vehicle i" +
-    "nformation.";
-            // 
-            // searchbtn
-            // 
-            this.searchbtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.searchbtn.BackColor = System.Drawing.Color.Transparent;
-            this.searchbtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
-            this.searchbtn.BorderColor = System.Drawing.Color.Transparent;
-            this.searchbtn.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.searchbtn.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
-            this.searchbtn.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
-            this.searchbtn.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
-            this.searchbtn.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
-            this.searchbtn.EnabledCalc = true;
-            this.searchbtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.searchbtn.ForeColor = System.Drawing.Color.White;
-            this.searchbtn.Location = new System.Drawing.Point(578, 41);
-            this.searchbtn.Name = "searchbtn";
-            this.searchbtn.OverColor = System.Drawing.Color.Black;
-            this.searchbtn.Size = new System.Drawing.Size(120, 36);
-            this.searchbtn.TabIndex = 1;
-            this.searchbtn.Text = "Search";
-            this.searchbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.searchbtn_Click);
-            // 
-            // search_txtbox
-            // 
-            this.search_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.label5.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.search_txtbox.BackColor = System.Drawing.Color.Transparent;
-            this.search_txtbox.BorderColor = System.Drawing.Color.Transparent;
-            this.search_txtbox.EdgeColor = System.Drawing.Color.White;
-            this.search_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.search_txtbox.ForeColor = System.Drawing.Color.Black;
-            this.search_txtbox.Location = new System.Drawing.Point(203, 41);
-            this.search_txtbox.MaxLength = 32767;
-            this.search_txtbox.Multiline = false;
-            this.search_txtbox.Name = "search_txtbox";
-            this.search_txtbox.ReadOnly = false;
-            this.search_txtbox.Size = new System.Drawing.Size(369, 36);
-            this.search_txtbox.TabIndex = 0;
-            this.search_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.search_txtbox.UseSystemPasswordChar = false;
+            this.label5.AutoSize = true;
+            this.label5.BackColor = System.Drawing.Color.Transparent;
+            this.label5.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.Black;
+            this.label5.Location = new System.Drawing.Point(19, 19);
+            this.label5.Margin = new System.Windows.Forms.Padding(5);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(138, 26);
+            this.label5.TabIndex = 3;
+            this.label5.Text = "Vehicle Model";
+            // 
+            // vhclmodel_txtbox
+            // 
+            this.vhclmodel_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.vhclmodel_txtbox.BackColor = System.Drawing.Color.Transparent;
+            this.vhclmodel_txtbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.vhclmodel_txtbox.EdgeColor = System.Drawing.Color.White;
+            this.vhclmodel_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.vhclmodel_txtbox.ForeColor = System.Drawing.Color.DimGray;
+            this.vhclmodel_txtbox.Location = new System.Drawing.Point(19, 55);
+            this.vhclmodel_txtbox.Margin = new System.Windows.Forms.Padding(5);
+            this.vhclmodel_txtbox.MaxLength = 32767;
+            this.vhclmodel_txtbox.Multiline = false;
+            this.vhclmodel_txtbox.Name = "vhclmodel_txtbox";
+            this.vhclmodel_txtbox.ReadOnly = false;
+            this.vhclmodel_txtbox.Size = new System.Drawing.Size(601, 36);
+            this.vhclmodel_txtbox.TabIndex = 2;
+            this.vhclmodel_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.vhclmodel_txtbox.UseSystemPasswordChar = false;
+            // 
+            // label1
+            // 
+            this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.Black;
+            this.label1.Location = new System.Drawing.Point(19, 101);
+            this.label1.Margin = new System.Windows.Forms.Padding(5);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(135, 26);
+            this.label1.TabIndex = 4;
+            this.label1.Text = "Plate Number";
+            // 
+            // platenum_txtbox
+            // 
+            this.platenum_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.platenum_txtbox.BackColor = System.Drawing.Color.Transparent;
+            this.platenum_txtbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
+            this.platenum_txtbox.EdgeColor = System.Drawing.Color.White;
+            this.platenum_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.platenum_txtbox.ForeColor = System.Drawing.Color.DimGray;
+            this.platenum_txtbox.Location = new System.Drawing.Point(19, 137);
+            this.platenum_txtbox.Margin = new System.Windows.Forms.Padding(5);
+            this.platenum_txtbox.MaxLength = 32767;
+            this.platenum_txtbox.Multiline = false;
+            this.platenum_txtbox.Name = "platenum_txtbox";
+            this.platenum_txtbox.ReadOnly = false;
+            this.platenum_txtbox.Size = new System.Drawing.Size(601, 36);
+            this.platenum_txtbox.TabIndex = 5;
+            this.platenum_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.platenum_txtbox.UseSystemPasswordChar = false;
+            // 
+            // registervhcbtn
+            // 
+            this.registervhcbtn.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.registervhcbtn.BackColor = System.Drawing.Color.Transparent;
+            this.registervhcbtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
+            this.registervhcbtn.BorderColor = System.Drawing.Color.Transparent;
+            this.registervhcbtn.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.registervhcbtn.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
+            this.registervhcbtn.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
+            this.registervhcbtn.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
+            this.registervhcbtn.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
+            this.registervhcbtn.EnabledCalc = true;
+            this.registervhcbtn.Font = new System.Drawing.Font("Candara", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.registervhcbtn.ForeColor = System.Drawing.Color.White;
+            this.registervhcbtn.Location = new System.Drawing.Point(22, 496);
+            this.registervhcbtn.Name = "registervhcbtn";
+            this.registervhcbtn.OverColor = System.Drawing.Color.Black;
+            this.registervhcbtn.Size = new System.Drawing.Size(633, 71);
+            this.registervhcbtn.TabIndex = 6;
+            this.registervhcbtn.Text = "Register Customer";
+            this.registervhcbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.registervhctn_Click);
+            // 
+            // rgstrnewlabel
+            // 
+            this.rgstrnewlabel.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
+            this.rgstrnewlabel.AutoSize = true;
+            this.rgstrnewlabel.BackColor = System.Drawing.Color.Transparent;
+            this.rgstrnewlabel.Font = new System.Drawing.Font("Candara", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rgstrnewlabel.ForeColor = System.Drawing.Color.White;
+            this.rgstrnewlabel.Location = new System.Drawing.Point(188, 20);
+            this.rgstrnewlabel.Name = "rgstrnewlabel";
+            this.rgstrnewlabel.Size = new System.Drawing.Size(384, 29);
+            this.rgstrnewlabel.TabIndex = 1;
+            this.rgstrnewlabel.Text = "REGISTER CUSTOMER AND VEHICLE";
+            this.rgstrnewlabel.Click += new System.EventHandler(this.rgstrnewlabel_Click);
             // 
             // accscontainer
             // 
@@ -1127,7 +1222,7 @@
             // 
             // adduserbtn
             // 
-            this.adduserbtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.adduserbtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.adduserbtn.BackColor = System.Drawing.Color.Transparent;
             this.adduserbtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
             this.adduserbtn.BorderColor = System.Drawing.Color.Transparent;
@@ -1139,12 +1234,12 @@
             this.adduserbtn.EnabledCalc = true;
             this.adduserbtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
             this.adduserbtn.ForeColor = System.Drawing.Color.White;
-            this.adduserbtn.Location = new System.Drawing.Point(869, 560);
+            this.adduserbtn.Location = new System.Drawing.Point(914, 23);
             this.adduserbtn.Name = "adduserbtn";
             this.adduserbtn.OverColor = System.Drawing.Color.Silver;
-            this.adduserbtn.Size = new System.Drawing.Size(230, 62);
+            this.adduserbtn.Size = new System.Drawing.Size(185, 51);
             this.adduserbtn.TabIndex = 22;
-            this.adduserbtn.Text = "Add User";
+            this.adduserbtn.Text = "Add User +";
             this.adduserbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.adduserbtn_Click);
             // 
             // deleteuserbtn
@@ -1265,11 +1360,279 @@
             this.foxBigLabel2.ForeColor = System.Drawing.Color.White;
             this.foxBigLabel2.Line = ReaLTaiizor.Controls.FoxBigLabel.Direction.Bottom;
             this.foxBigLabel2.LineColor = System.Drawing.Color.Transparent;
-            this.foxBigLabel2.Location = new System.Drawing.Point(193, 20);
+            this.foxBigLabel2.Location = new System.Drawing.Point(193, 23);
             this.foxBigLabel2.Name = "foxBigLabel2";
             this.foxBigLabel2.Size = new System.Drawing.Size(242, 46);
             this.foxBigLabel2.TabIndex = 1;
             this.foxBigLabel2.Text = "User Management";
+            // 
+            // srvclgscontainer
+            // 
+            this.srvclgscontainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(113)))), ((int)(((byte)(107)))), ((int)(((byte)(109)))));
+            this.srvclgscontainer.Controls.Add(this.reportbtn);
+            this.srvclgscontainer.Controls.Add(this.searchresultscontainer);
+            this.srvclgscontainer.Controls.Add(this.foxLabel1);
+            this.srvclgscontainer.Controls.Add(this.searchbtn);
+            this.srvclgscontainer.Controls.Add(this.search_txtbox);
+            this.srvclgscontainer.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.srvclgscontainer.Location = new System.Drawing.Point(0, 0);
+            this.srvclgscontainer.Name = "srvclgscontainer";
+            this.srvclgscontainer.Size = new System.Drawing.Size(1111, 652);
+            this.srvclgscontainer.TabIndex = 15;
+            // 
+            // reportbtn
+            // 
+            this.reportbtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.reportbtn.BackColor = System.Drawing.Color.Transparent;
+            this.reportbtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
+            this.reportbtn.BorderColor = System.Drawing.Color.Transparent;
+            this.reportbtn.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.reportbtn.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
+            this.reportbtn.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
+            this.reportbtn.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
+            this.reportbtn.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
+            this.reportbtn.EnabledCalc = true;
+            this.reportbtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.reportbtn.ForeColor = System.Drawing.Color.White;
+            this.reportbtn.Location = new System.Drawing.Point(869, 41);
+            this.reportbtn.Name = "reportbtn";
+            this.reportbtn.OverColor = System.Drawing.Color.Black;
+            this.reportbtn.Size = new System.Drawing.Size(220, 43);
+            this.reportbtn.TabIndex = 5;
+            this.reportbtn.Text = "Generate Report";
+            this.reportbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.reportbtn_Click);
+            // 
+            // searchresultscontainer
+            // 
+            this.searchresultscontainer.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.searchresultscontainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.searchresultscontainer.Controls.Add(this.materialCard12);
+            this.searchresultscontainer.Controls.Add(this.materialCard11);
+            this.searchresultscontainer.Controls.Add(this.addvehiclebtn);
+            this.searchresultscontainer.Controls.Add(this.newjoborderbtn);
+            this.searchresultscontainer.Controls.Add(this.vhcleditinfo);
+            this.searchresultscontainer.Controls.Add(this.cxeditinfo);
+            this.searchresultscontainer.Controls.Add(this.foxLabel4);
+            this.searchresultscontainer.Controls.Add(this.foxLabel3);
+            this.searchresultscontainer.Depth = 0;
+            this.searchresultscontainer.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.searchresultscontainer.Location = new System.Drawing.Point(203, 95);
+            this.searchresultscontainer.Margin = new System.Windows.Forms.Padding(14);
+            this.searchresultscontainer.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.searchresultscontainer.Name = "searchresultscontainer";
+            this.searchresultscontainer.Padding = new System.Windows.Forms.Padding(14);
+            this.searchresultscontainer.Size = new System.Drawing.Size(885, 501);
+            this.searchresultscontainer.TabIndex = 4;
+            this.searchresultscontainer.Paint += new System.Windows.Forms.PaintEventHandler(this.searchresultscontainer_Paint);
+            // 
+            // addvehiclebtn
+            // 
+            this.addvehiclebtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.addvehiclebtn.BackColor = System.Drawing.Color.Transparent;
+            this.addvehiclebtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
+            this.addvehiclebtn.BorderColor = System.Drawing.Color.Transparent;
+            this.addvehiclebtn.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.addvehiclebtn.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
+            this.addvehiclebtn.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
+            this.addvehiclebtn.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
+            this.addvehiclebtn.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
+            this.addvehiclebtn.EnabledCalc = true;
+            this.addvehiclebtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.addvehiclebtn.ForeColor = System.Drawing.Color.White;
+            this.addvehiclebtn.Location = new System.Drawing.Point(17, 445);
+            this.addvehiclebtn.Name = "addvehiclebtn";
+            this.addvehiclebtn.OverColor = System.Drawing.Color.Black;
+            this.addvehiclebtn.Size = new System.Drawing.Size(144, 36);
+            this.addvehiclebtn.TabIndex = 11;
+            this.addvehiclebtn.Text = "Add Vehicle +";
+            this.addvehiclebtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.addvehiclebtn_Click);
+            // 
+            // newjoborderbtn
+            // 
+            this.newjoborderbtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.newjoborderbtn.BackColor = System.Drawing.Color.Transparent;
+            this.newjoborderbtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(8)))), ((int)(((byte)(28)))));
+            this.newjoborderbtn.BorderColor = System.Drawing.Color.Transparent;
+            this.newjoborderbtn.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.newjoborderbtn.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
+            this.newjoborderbtn.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
+            this.newjoborderbtn.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
+            this.newjoborderbtn.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
+            this.newjoborderbtn.EnabledCalc = true;
+            this.newjoborderbtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.newjoborderbtn.ForeColor = System.Drawing.Color.White;
+            this.newjoborderbtn.Location = new System.Drawing.Point(692, 445);
+            this.newjoborderbtn.Name = "newjoborderbtn";
+            this.newjoborderbtn.OverColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(8)))), ((int)(((byte)(28)))));
+            this.newjoborderbtn.Size = new System.Drawing.Size(176, 36);
+            this.newjoborderbtn.TabIndex = 10;
+            this.newjoborderbtn.Text = "New Job Order";
+            this.newjoborderbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.foxButton2_Click_1);
+            // 
+            // vhcleditinfo
+            // 
+            this.vhcleditinfo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.vhcleditinfo.BackColor = System.Drawing.Color.Transparent;
+            this.vhcleditinfo.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
+            this.vhcleditinfo.BorderColor = System.Drawing.Color.Transparent;
+            this.vhcleditinfo.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.vhcleditinfo.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
+            this.vhcleditinfo.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
+            this.vhcleditinfo.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
+            this.vhcleditinfo.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
+            this.vhcleditinfo.EnabledCalc = true;
+            this.vhcleditinfo.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.vhcleditinfo.ForeColor = System.Drawing.Color.White;
+            this.vhcleditinfo.Location = new System.Drawing.Point(457, 445);
+            this.vhcleditinfo.Name = "vhcleditinfo";
+            this.vhcleditinfo.OverColor = System.Drawing.Color.Black;
+            this.vhcleditinfo.Size = new System.Drawing.Size(229, 36);
+            this.vhcleditinfo.TabIndex = 9;
+            this.vhcleditinfo.Text = "Edit Vehicle Info.";
+            this.vhcleditinfo.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.vhcleditinfo_Click);
+            // 
+            // cxeditinfo
+            // 
+            this.cxeditinfo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cxeditinfo.BackColor = System.Drawing.Color.Transparent;
+            this.cxeditinfo.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
+            this.cxeditinfo.BorderColor = System.Drawing.Color.Transparent;
+            this.cxeditinfo.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.cxeditinfo.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
+            this.cxeditinfo.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
+            this.cxeditinfo.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
+            this.cxeditinfo.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
+            this.cxeditinfo.EnabledCalc = true;
+            this.cxeditinfo.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.cxeditinfo.ForeColor = System.Drawing.Color.White;
+            this.cxeditinfo.Location = new System.Drawing.Point(637, 16);
+            this.cxeditinfo.Name = "cxeditinfo";
+            this.cxeditinfo.OverColor = System.Drawing.Color.Black;
+            this.cxeditinfo.Size = new System.Drawing.Size(229, 36);
+            this.cxeditinfo.TabIndex = 5;
+            this.cxeditinfo.Text = "Edit Customer Info.";
+            this.cxeditinfo.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.foxButton2_Click);
+            // 
+            // vhclsownedgrid
+            // 
+            this.vhclsownedgrid.AllowUserToAddRows = false;
+            this.vhclsownedgrid.AllowUserToDeleteRows = false;
+            this.vhclsownedgrid.AllowUserToResizeColumns = false;
+            this.vhclsownedgrid.AllowUserToResizeRows = false;
+            this.vhclsownedgrid.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.vhclsownedgrid.BackgroundColor = System.Drawing.Color.Gainsboro;
+            this.vhclsownedgrid.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.vhclsownedgrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.vhclsownedgrid.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.vhclsownedgrid.Location = new System.Drawing.Point(14, 14);
+            this.vhclsownedgrid.MultiSelect = false;
+            this.vhclsownedgrid.Name = "vhclsownedgrid";
+            this.vhclsownedgrid.ReadOnly = true;
+            this.vhclsownedgrid.RowHeadersVisible = false;
+            this.vhclsownedgrid.RowHeadersWidth = 51;
+            this.vhclsownedgrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.vhclsownedgrid.Size = new System.Drawing.Size(820, 193);
+            this.vhclsownedgrid.TabIndex = 8;
+            this.vhclsownedgrid.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.vhclsownedgrid_CellContentClick);
+            this.vhclsownedgrid.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.vhclsownedgrid_CellDoubleClick);
+            // 
+            // foxLabel4
+            // 
+            this.foxLabel4.BackColor = System.Drawing.Color.Transparent;
+            this.foxLabel4.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.foxLabel4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
+            this.foxLabel4.Location = new System.Drawing.Point(18, 176);
+            this.foxLabel4.Name = "foxLabel4";
+            this.foxLabel4.Size = new System.Drawing.Size(157, 23);
+            this.foxLabel4.TabIndex = 7;
+            this.foxLabel4.Text = "Vehicles Owned";
+            // 
+            // cxdetailsgrid
+            // 
+            this.cxdetailsgrid.AllowUserToAddRows = false;
+            this.cxdetailsgrid.AllowUserToDeleteRows = false;
+            this.cxdetailsgrid.AllowUserToResizeColumns = false;
+            this.cxdetailsgrid.AllowUserToResizeRows = false;
+            this.cxdetailsgrid.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.cxdetailsgrid.BackgroundColor = System.Drawing.Color.Gainsboro;
+            this.cxdetailsgrid.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.cxdetailsgrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.cxdetailsgrid.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.cxdetailsgrid.Location = new System.Drawing.Point(14, 14);
+            this.cxdetailsgrid.Name = "cxdetailsgrid";
+            this.cxdetailsgrid.ReadOnly = true;
+            this.cxdetailsgrid.RowHeadersVisible = false;
+            this.cxdetailsgrid.RowHeadersWidth = 51;
+            this.cxdetailsgrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.cxdetailsgrid.Size = new System.Drawing.Size(821, 75);
+            this.cxdetailsgrid.TabIndex = 6;
+            // 
+            // foxLabel3
+            // 
+            this.foxLabel3.BackColor = System.Drawing.Color.Transparent;
+            this.foxLabel3.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.foxLabel3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
+            this.foxLabel3.Location = new System.Drawing.Point(17, 29);
+            this.foxLabel3.Name = "foxLabel3";
+            this.foxLabel3.Size = new System.Drawing.Size(170, 23);
+            this.foxLabel3.TabIndex = 5;
+            this.foxLabel3.Text = "Customer Details";
+            this.foxLabel3.Click += new System.EventHandler(this.foxLabel3_Click);
+            // 
+            // foxLabel1
+            // 
+            this.foxLabel1.BackColor = System.Drawing.Color.Transparent;
+            this.foxLabel1.Font = new System.Drawing.Font("Candara", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.foxLabel1.ForeColor = System.Drawing.Color.White;
+            this.foxLabel1.Location = new System.Drawing.Point(203, 12);
+            this.foxLabel1.Name = "foxLabel1";
+            this.foxLabel1.Size = new System.Drawing.Size(761, 23);
+            this.foxLabel1.TabIndex = 2;
+            this.foxLabel1.Text = "Search a plate number of a customer’s vehicle to view full customer and vehicle i" +
+    "nformation.";
+            // 
+            // searchbtn
+            // 
+            this.searchbtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.searchbtn.BackColor = System.Drawing.Color.Transparent;
+            this.searchbtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
+            this.searchbtn.BorderColor = System.Drawing.Color.Transparent;
+            this.searchbtn.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.searchbtn.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
+            this.searchbtn.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
+            this.searchbtn.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
+            this.searchbtn.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
+            this.searchbtn.EnabledCalc = true;
+            this.searchbtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.searchbtn.ForeColor = System.Drawing.Color.White;
+            this.searchbtn.Location = new System.Drawing.Point(578, 48);
+            this.searchbtn.Name = "searchbtn";
+            this.searchbtn.OverColor = System.Drawing.Color.Black;
+            this.searchbtn.Size = new System.Drawing.Size(120, 36);
+            this.searchbtn.TabIndex = 1;
+            this.searchbtn.Text = "Search";
+            this.searchbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.searchbtn_Click);
+            // 
+            // search_txtbox
+            // 
+            this.search_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.search_txtbox.BackColor = System.Drawing.Color.Transparent;
+            this.search_txtbox.BorderColor = System.Drawing.Color.Transparent;
+            this.search_txtbox.EdgeColor = System.Drawing.Color.White;
+            this.search_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
+            this.search_txtbox.ForeColor = System.Drawing.Color.Black;
+            this.search_txtbox.Location = new System.Drawing.Point(203, 48);
+            this.search_txtbox.MaxLength = 32767;
+            this.search_txtbox.Multiline = false;
+            this.search_txtbox.Name = "search_txtbox";
+            this.search_txtbox.ReadOnly = false;
+            this.search_txtbox.Size = new System.Drawing.Size(369, 36);
+            this.search_txtbox.TabIndex = 0;
+            this.search_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
+            this.search_txtbox.UseSystemPasswordChar = false;
             // 
             // cstmrscontainer
             // 
@@ -1376,303 +1739,44 @@
             this.foxBigLabel4.TabIndex = 1;
             this.foxBigLabel4.Text = "Customer Accounts";
             // 
-            // rgstrcontainer
-            // 
-            this.rgstrcontainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(113)))), ((int)(((byte)(107)))), ((int)(((byte)(109)))));
-            this.rgstrcontainer.Controls.Add(this.label7);
-            this.rgstrcontainer.Controls.Add(this.label6);
-            this.rgstrcontainer.Controls.Add(this.pictureBox4);
-            this.rgstrcontainer.Controls.Add(this.pictureBox3);
-            this.rgstrcontainer.Controls.Add(this.rgstrnewcontainer);
-            this.rgstrcontainer.Controls.Add(this.rgstrnewlabel);
-            this.rgstrcontainer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.rgstrcontainer.Location = new System.Drawing.Point(0, 0);
-            this.rgstrcontainer.Name = "rgstrcontainer";
-            this.rgstrcontainer.Size = new System.Drawing.Size(1111, 652);
-            this.rgstrcontainer.TabIndex = 3;
-            this.rgstrcontainer.Paint += new System.Windows.Forms.PaintEventHandler(this.rgstrcontainer_Paint);
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.BackColor = System.Drawing.Color.Transparent;
-            this.label7.Font = new System.Drawing.Font("Candara", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.ForeColor = System.Drawing.Color.White;
-            this.label7.Location = new System.Drawing.Point(198, 469);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(215, 29);
-            this.label7.TabIndex = 14;
-            this.label7.Text = "Vehicle Information";
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.BackColor = System.Drawing.Color.Transparent;
-            this.label6.Font = new System.Drawing.Font("Candara", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = System.Drawing.Color.White;
-            this.label6.Location = new System.Drawing.Point(184, 178);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(241, 29);
-            this.label6.TabIndex = 13;
-            this.label6.Text = "Customer Information";
-            // 
-            // pictureBox4
-            // 
-            this.pictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox4.Image")));
-            this.pictureBox4.Location = new System.Drawing.Point(253, 384);
-            this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(97, 79);
-            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox4.TabIndex = 12;
-            this.pictureBox4.TabStop = false;
-            this.pictureBox4.Click += new System.EventHandler(this.pictureBox4_Click);
-            // 
-            // pictureBox3
-            // 
-            this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
-            this.pictureBox3.Location = new System.Drawing.Point(253, 92);
-            this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(97, 79);
-            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox3.TabIndex = 11;
-            this.pictureBox3.TabStop = false;
-            // 
-            // rgstrnewcontainer
-            // 
-            this.rgstrnewcontainer.BackColor = System.Drawing.Color.Transparent;
-            this.rgstrnewcontainer.Controls.Add(this.registervhcbtn);
-            this.rgstrnewcontainer.Controls.Add(this.address_txtbox);
-            this.rgstrnewcontainer.Controls.Add(this.label4);
-            this.rgstrnewcontainer.Controls.Add(this.platenum_txtbox);
-            this.rgstrnewcontainer.Controls.Add(this.vhclmodel_txtbox);
-            this.rgstrnewcontainer.Controls.Add(this.label1);
-            this.rgstrnewcontainer.Controls.Add(this.label3);
-            this.rgstrnewcontainer.Controls.Add(this.phonenum_txtbox);
-            this.rgstrnewcontainer.Controls.Add(this.label2);
-            this.rgstrnewcontainer.Controls.Add(this.fname_txtbox);
-            this.rgstrnewcontainer.Controls.Add(this.label5);
-            this.rgstrnewcontainer.Location = new System.Drawing.Point(431, 55);
-            this.rgstrnewcontainer.Name = "rgstrnewcontainer";
-            this.rgstrnewcontainer.Padding = new System.Windows.Forms.Padding(7);
-            this.rgstrnewcontainer.Size = new System.Drawing.Size(618, 591);
-            this.rgstrnewcontainer.TabIndex = 0;
-            this.rgstrnewcontainer.Paint += new System.Windows.Forms.PaintEventHandler(this.rgstrnewcontainer_Paint);
-            // 
-            // registervhcbtn
-            // 
-            this.registervhcbtn.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.registervhcbtn.BackColor = System.Drawing.Color.Transparent;
-            this.registervhcbtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
-            this.registervhcbtn.BorderColor = System.Drawing.Color.Transparent;
-            this.registervhcbtn.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.registervhcbtn.DisabledBaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
-            this.registervhcbtn.DisabledBorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(209)))), ((int)(((byte)(209)))), ((int)(((byte)(209)))));
-            this.registervhcbtn.DisabledTextColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(178)))), ((int)(((byte)(190)))));
-            this.registervhcbtn.DownColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(232)))), ((int)(((byte)(232)))));
-            this.registervhcbtn.EnabledCalc = true;
-            this.registervhcbtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.registervhcbtn.ForeColor = System.Drawing.Color.White;
-            this.registervhcbtn.Location = new System.Drawing.Point(147, 485);
-            this.registervhcbtn.Name = "registervhcbtn";
-            this.registervhcbtn.OverColor = System.Drawing.Color.Black;
-            this.registervhcbtn.Size = new System.Drawing.Size(359, 71);
-            this.registervhcbtn.TabIndex = 6;
-            this.registervhcbtn.Text = "Submit";
-            this.registervhcbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.registervhctn_Click);
-            // 
-            // address_txtbox
-            // 
-            this.address_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.address_txtbox.BackColor = System.Drawing.Color.Transparent;
-            this.address_txtbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.address_txtbox.EdgeColor = System.Drawing.Color.White;
-            this.address_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.address_txtbox.ForeColor = System.Drawing.Color.DimGray;
-            this.address_txtbox.Location = new System.Drawing.Point(22, 192);
-            this.address_txtbox.Margin = new System.Windows.Forms.Padding(5);
-            this.address_txtbox.MaxLength = 32767;
-            this.address_txtbox.Multiline = false;
-            this.address_txtbox.Name = "address_txtbox";
-            this.address_txtbox.ReadOnly = false;
-            this.address_txtbox.Size = new System.Drawing.Size(585, 36);
-            this.address_txtbox.TabIndex = 5;
-            this.address_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.address_txtbox.UseSystemPasswordChar = false;
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.BackColor = System.Drawing.Color.Transparent;
-            this.label4.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.White;
-            this.label4.Location = new System.Drawing.Point(17, 163);
-            this.label4.Margin = new System.Windows.Forms.Padding(5);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(85, 26);
-            this.label4.TabIndex = 4;
-            this.label4.Text = "Address";
-            this.label4.Click += new System.EventHandler(this.label4_Click);
-            // 
-            // platenum_txtbox
-            // 
-            this.platenum_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.platenum_txtbox.BackColor = System.Drawing.Color.Transparent;
-            this.platenum_txtbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.platenum_txtbox.EdgeColor = System.Drawing.Color.White;
-            this.platenum_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.platenum_txtbox.ForeColor = System.Drawing.Color.DimGray;
-            this.platenum_txtbox.Location = new System.Drawing.Point(24, 407);
-            this.platenum_txtbox.Margin = new System.Windows.Forms.Padding(5);
-            this.platenum_txtbox.MaxLength = 32767;
-            this.platenum_txtbox.Multiline = false;
-            this.platenum_txtbox.Name = "platenum_txtbox";
-            this.platenum_txtbox.ReadOnly = false;
-            this.platenum_txtbox.Size = new System.Drawing.Size(585, 36);
-            this.platenum_txtbox.TabIndex = 5;
-            this.platenum_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.platenum_txtbox.UseSystemPasswordChar = false;
-            // 
-            // vhclmodel_txtbox
-            // 
-            this.vhclmodel_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.vhclmodel_txtbox.BackColor = System.Drawing.Color.Transparent;
-            this.vhclmodel_txtbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.vhclmodel_txtbox.EdgeColor = System.Drawing.Color.White;
-            this.vhclmodel_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
-            this.vhclmodel_txtbox.ForeColor = System.Drawing.Color.DimGray;
-            this.vhclmodel_txtbox.Location = new System.Drawing.Point(22, 336);
-            this.vhclmodel_txtbox.Margin = new System.Windows.Forms.Padding(5);
-            this.vhclmodel_txtbox.MaxLength = 32767;
-            this.vhclmodel_txtbox.Multiline = false;
-            this.vhclmodel_txtbox.Name = "vhclmodel_txtbox";
-            this.vhclmodel_txtbox.ReadOnly = false;
-            this.vhclmodel_txtbox.Size = new System.Drawing.Size(585, 36);
-            this.vhclmodel_txtbox.TabIndex = 2;
-            this.vhclmodel_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.vhclmodel_txtbox.UseSystemPasswordChar = false;
-            // 
-            // label1
-            // 
-            this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(17, 382);
-            this.label1.Margin = new System.Windows.Forms.Padding(5);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(135, 26);
-            this.label1.TabIndex = 4;
-            this.label1.Text = "Plate Number";
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.BackColor = System.Drawing.Color.Transparent;
-            this.label3.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(17, 91);
-            this.label3.Margin = new System.Windows.Forms.Padding(5);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(146, 26);
-            this.label3.TabIndex = 3;
-            this.label3.Text = "Phone Number";
-            this.label3.Click += new System.EventHandler(this.label3_Click);
-            // 
-            // phonenum_txtbox
-            // 
-            this.phonenum_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.phonenum_txtbox.BackColor = System.Drawing.Color.Transparent;
-            this.phonenum_txtbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.phonenum_txtbox.EdgeColor = System.Drawing.Color.White;
-            this.phonenum_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.phonenum_txtbox.ForeColor = System.Drawing.Color.DimGray;
-            this.phonenum_txtbox.Location = new System.Drawing.Point(22, 117);
-            this.phonenum_txtbox.Margin = new System.Windows.Forms.Padding(5);
-            this.phonenum_txtbox.MaxLength = 32767;
-            this.phonenum_txtbox.Multiline = false;
-            this.phonenum_txtbox.Name = "phonenum_txtbox";
-            this.phonenum_txtbox.ReadOnly = false;
-            this.phonenum_txtbox.Size = new System.Drawing.Size(585, 36);
-            this.phonenum_txtbox.TabIndex = 2;
-            this.phonenum_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.phonenum_txtbox.UseSystemPasswordChar = false;
-            this.phonenum_txtbox.TextChanged += new System.EventHandler(this.dungeonTextBox2_TextChanged);
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.BackColor = System.Drawing.Color.Transparent;
-            this.label2.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(17, 20);
-            this.label2.Margin = new System.Windows.Forms.Padding(5);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(100, 26);
-            this.label2.TabIndex = 1;
-            this.label2.Text = "Full Name";
-            // 
-            // fname_txtbox
-            // 
-            this.fname_txtbox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.fname_txtbox.BackColor = System.Drawing.Color.Transparent;
-            this.fname_txtbox.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(180)))), ((int)(((byte)(180)))));
-            this.fname_txtbox.EdgeColor = System.Drawing.Color.White;
-            this.fname_txtbox.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.fname_txtbox.ForeColor = System.Drawing.Color.DimGray;
-            this.fname_txtbox.Location = new System.Drawing.Point(22, 46);
-            this.fname_txtbox.Margin = new System.Windows.Forms.Padding(5);
-            this.fname_txtbox.MaxLength = 32767;
-            this.fname_txtbox.Multiline = false;
-            this.fname_txtbox.Name = "fname_txtbox";
-            this.fname_txtbox.ReadOnly = false;
-            this.fname_txtbox.Size = new System.Drawing.Size(587, 36);
-            this.fname_txtbox.TabIndex = 0;
-            this.fname_txtbox.TextAlignment = System.Windows.Forms.HorizontalAlignment.Left;
-            this.fname_txtbox.UseSystemPasswordChar = false;
-            // 
-            // label5
-            // 
-            this.label5.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.label5.AutoSize = true;
-            this.label5.BackColor = System.Drawing.Color.Transparent;
-            this.label5.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.White;
-            this.label5.Location = new System.Drawing.Point(17, 307);
-            this.label5.Margin = new System.Windows.Forms.Padding(5);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(138, 26);
-            this.label5.TabIndex = 3;
-            this.label5.Text = "Vehicle Model";
-            // 
-            // rgstrnewlabel
-            // 
-            this.rgstrnewlabel.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.rgstrnewlabel.AutoSize = true;
-            this.rgstrnewlabel.BackColor = System.Drawing.Color.Transparent;
-            this.rgstrnewlabel.Font = new System.Drawing.Font("Candara", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rgstrnewlabel.ForeColor = System.Drawing.Color.White;
-            this.rgstrnewlabel.Location = new System.Drawing.Point(188, 20);
-            this.rgstrnewlabel.Name = "rgstrnewlabel";
-            this.rgstrnewlabel.Size = new System.Drawing.Size(384, 29);
-            this.rgstrnewlabel.TabIndex = 1;
-            this.rgstrnewlabel.Text = "REGISTER CUSTOMER AND VEHICLE";
-            this.rgstrnewlabel.Click += new System.EventHandler(this.rgstrnewlabel_Click);
-            // 
             // clocktimer
             // 
             this.clocktimer.Enabled = true;
             this.clocktimer.Interval = 1000;
             this.clocktimer.Tick += new System.EventHandler(this.clocktimer_Tick);
+            // 
+            // materialCard11
+            // 
+            this.materialCard11.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.materialCard11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.materialCard11.Controls.Add(this.vhclsownedgrid);
+            this.materialCard11.Depth = 0;
+            this.materialCard11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.materialCard11.Location = new System.Drawing.Point(18, 205);
+            this.materialCard11.Margin = new System.Windows.Forms.Padding(14);
+            this.materialCard11.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.materialCard11.Name = "materialCard11";
+            this.materialCard11.Padding = new System.Windows.Forms.Padding(14);
+            this.materialCard11.Size = new System.Drawing.Size(848, 221);
+            this.materialCard11.TabIndex = 12;
+            // 
+            // materialCard12
+            // 
+            this.materialCard12.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.materialCard12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.materialCard12.Controls.Add(this.cxdetailsgrid);
+            this.materialCard12.Depth = 0;
+            this.materialCard12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(222)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.materialCard12.Location = new System.Drawing.Point(17, 56);
+            this.materialCard12.Margin = new System.Windows.Forms.Padding(14);
+            this.materialCard12.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            this.materialCard12.Name = "materialCard12";
+            this.materialCard12.Padding = new System.Windows.Forms.Padding(14);
+            this.materialCard12.Size = new System.Drawing.Size(849, 103);
+            this.materialCard12.TabIndex = 13;
             // 
             // dashboard
             // 
@@ -1699,28 +1803,41 @@
             this.editprofile.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.inventorygrid)).EndInit();
             this.materialCard2.ResumeLayout(false);
+            this.materialCard10.ResumeLayout(false);
+            this.materialCard10.PerformLayout();
+            this.materialCard9.ResumeLayout(false);
+            this.materialCard9.PerformLayout();
             this.materialCard6.ResumeLayout(false);
             this.materialCard6.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.materialCard1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pendingjobgrid)).EndInit();
+            this.rgstrcontainer.ResumeLayout(false);
+            this.rgstrcontainer.PerformLayout();
+            this.materialCard5.ResumeLayout(false);
+            this.materialCard5.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
+            this.materialCard3.ResumeLayout(false);
+            this.materialCard3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
+            this.rgstrnewcontainer.ResumeLayout(false);
+            this.materialCard8.ResumeLayout(false);
+            this.materialCard8.PerformLayout();
+            this.materialCard7.ResumeLayout(false);
+            this.materialCard7.PerformLayout();
+            this.accscontainer.ResumeLayout(false);
+            this.materialCard4.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.usergrid)).EndInit();
             this.srvclgscontainer.ResumeLayout(false);
             this.searchresultscontainer.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.vhclsownedgrid)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.cxdetailsgrid)).EndInit();
-            this.accscontainer.ResumeLayout(false);
-            this.materialCard4.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.usergrid)).EndInit();
             this.cstmrscontainer.ResumeLayout(false);
             this.finishedjobgrid.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.customeraccsgrid)).EndInit();
-            this.rgstrcontainer.ResumeLayout(false);
-            this.rgstrcontainer.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
-            this.rgstrnewcontainer.ResumeLayout(false);
-            this.rgstrnewcontainer.PerformLayout();
+            this.materialCard11.ResumeLayout(false);
+            this.materialCard12.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -1763,7 +1880,6 @@
         private ReaLTaiizor.Controls.DungeonTextBox search_txtbox;
         private ReaLTaiizor.Controls.MaterialCard searchresultscontainer;
         private ReaLTaiizor.Controls.FoxLabel foxLabel3;
-        private ReaLTaiizor.Controls.FoxLabel foxLabel2;
         private System.Windows.Forms.DataGridView cxdetailsgrid;
         private ReaLTaiizor.Controls.FoxButton cxeditinfo;
         private System.Windows.Forms.DataGridView vhclsownedgrid;
@@ -1780,12 +1896,8 @@
         private ReaLTaiizor.Controls.DungeonTextBox searchjob_txtbox;
         private ReaLTaiizor.Controls.FoxBigLabel foxBigLabel8;
         private ReaLTaiizor.Controls.FoxButton homesearchbtn;
-        private ReaLTaiizor.Controls.FoxButton viewunpaidjob;
-        private ReaLTaiizor.Controls.FoxButton viewfinishjob;
         private ReaLTaiizor.Controls.MaterialCard materialCard2;
         private System.Windows.Forms.PictureBox pictureBox1;
-        private ReaLTaiizor.Controls.DungeonTextBox finishjobcounter;
-        private ReaLTaiizor.Controls.DungeonTextBox unpaidjobcounter;
         private ReaLTaiizor.Controls.FoxBigLabel foxBigLabel7;
         private System.Windows.Forms.PictureBox pictureBox2;
         private ReaLTaiizor.Controls.FoxBigLabel foxBigLabel9;
@@ -1815,5 +1927,17 @@
         private System.Windows.Forms.Label setdate;
         private System.Windows.Forms.Label settime;
         private ReaLTaiizor.Controls.MaterialCard materialCard6;
+        private ReaLTaiizor.Controls.MaterialCard materialCard3;
+        private ReaLTaiizor.Controls.MaterialCard materialCard5;
+        private ReaLTaiizor.Controls.MaterialCard materialCard7;
+        private ReaLTaiizor.Controls.MaterialCard materialCard8;
+        private ReaLTaiizor.Controls.FoxButton viewfinishjob;
+        private ReaLTaiizor.Controls.MaterialCard materialCard9;
+        private ReaLTaiizor.Controls.MaterialCard materialCard10;
+        private ReaLTaiizor.Controls.FoxButton viewunpaidjob;
+        private ReaLTaiizor.Controls.BigLabel unpaidjobcounter;
+        private ReaLTaiizor.Controls.BigLabel finishedjobcounter;
+        private ReaLTaiizor.Controls.MaterialCard materialCard12;
+        private ReaLTaiizor.Controls.MaterialCard materialCard11;
     }
 }

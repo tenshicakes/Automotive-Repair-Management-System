@@ -135,7 +135,7 @@ namespace Olvarra_Capstone
 
     if (success)
     {
-        MessageBox.Show("Job order updated and inventory deducted successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        MessageBox.Show("Job Order has been marked as finished!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
         this.Close();
     }
     else

@@ -159,7 +159,7 @@
             this.reportbtn.Location = new System.Drawing.Point(36, 52);
             this.reportbtn.Name = "reportbtn";
             this.reportbtn.OverColor = System.Drawing.Color.Black;
-            this.reportbtn.Size = new System.Drawing.Size(185, 40);
+            this.reportbtn.Size = new System.Drawing.Size(336, 40);
             this.reportbtn.TabIndex = 14;
             this.reportbtn.Text = "Generate Report";
             this.reportbtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.reportbtn_Click);
@@ -181,7 +181,6 @@
             this.Name = "FinishedJob";
             this.ShowIcon = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.FinishedJob_Load);
             this.MaterialCard.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.finishedjobgrid)).EndInit();

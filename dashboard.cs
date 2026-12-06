@@ -147,6 +147,9 @@ namespace Olvarra_Capstone
             LoadUsersToGrid();
             SetupUserGridStyle();
 
+            CountFinishedJob();
+            CountUnpaidJob();
+
 
         }
 
@@ -410,6 +413,45 @@ namespace Olvarra_Capstone
             LoadProductsToInventoryGrid();
         }
 
+        private void CountFinishedJob()
+        {
+            try
+            {
+               
+                string query = "SELECT COUNT(*) FROM ServiceLogs WHERE Status = 'Finished'";
+                object result = DatabaseHelper.ExecuteScalar(query, null);
+
+                int totalFinished = (result != null && result != DBNull.Value) ? Convert.ToInt32(result) : 0;
+                finishedjobcounter.Text = totalFinished.ToString();
+            }
+            catch (Exception ex)
+            {
+                finishedjobcounter.Text = "0";
+                MessageBox.Show("Error counting finished jobs: " + ex.Message, "Database Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void CountUnpaidJob()
+        {
+            try
+            {
+               
+                string query = @"
+            SELECT COUNT(*) 
+            FROM ServiceLogs s 
+            LEFT JOIN PaymentLogs p ON s.LogID = p.LogID 
+            WHERE p.LogID IS NULL";
+                object result = DatabaseHelper.ExecuteScalar(query, null);
+
+                int totalUnpaid = (result != null && result != DBNull.Value) ? Convert.ToInt32(result) : 0;
+                unpaidjobcounter.Text = totalUnpaid.ToString();
+            }
+            catch (Exception ex)
+            {
+                unpaidjobcounter.Text = "0";
+                MessageBox.Show("Error counting unpaid jobs: " + ex.Message, "Database Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
 
 
         //====================== REGISTER BUTTON ================ REGISTER BUTTON ==================== REGISTER BUTTON ==================
@@ -426,7 +468,7 @@ namespace Olvarra_Capstone
         {
             if (char.IsControl(e.KeyChar)) return;
 
-            // Check if text is highlighted so users can still overwrite selected digits at 11 chars
+           
             int selectionLength = 0;
             foreach (Control child in phonenum_txtbox.Controls)
             {

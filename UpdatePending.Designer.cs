@@ -404,6 +404,7 @@
             this.MinimumSize = new System.Drawing.Size(788, 553);
             this.Name = "UpdatePending";
             this.ShowIcon = false;
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Load += new System.EventHandler(this.UpdatePending_Load);
             this.materialCard1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.partsusedgrid)).EndInit();

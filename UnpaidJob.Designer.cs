@@ -51,7 +51,7 @@
             this.materialCard1.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             this.materialCard1.Name = "materialCard1";
             this.materialCard1.Padding = new System.Windows.Forms.Padding(14);
-            this.materialCard1.Size = new System.Drawing.Size(845, 291);
+            this.materialCard1.Size = new System.Drawing.Size(845, 377);
             this.materialCard1.TabIndex = 1;
             this.materialCard1.Paint += new System.Windows.Forms.PaintEventHandler(this.materialCard1_Paint);
             // 
@@ -72,17 +72,15 @@
             this.unpaidjobgrid.ReadOnly = true;
             this.unpaidjobgrid.RowHeadersVisible = false;
             this.unpaidjobgrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.unpaidjobgrid.Size = new System.Drawing.Size(817, 263);
+            this.unpaidjobgrid.Size = new System.Drawing.Size(817, 349);
             this.unpaidjobgrid.TabIndex = 11;
             // 
             // foxbutton
             // 
-            this.foxbutton.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
             this.foxbutton.BackColor = System.Drawing.Color.Transparent;
             this.foxbutton.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.foxbutton.ForeColor = System.Drawing.Color.White;
-            this.foxbutton.Location = new System.Drawing.Point(23, 12);
+            this.foxbutton.Location = new System.Drawing.Point(184, 12);
             this.foxbutton.Name = "foxbutton";
             this.foxbutton.Size = new System.Drawing.Size(514, 23);
             this.foxbutton.TabIndex = 8;
@@ -90,7 +88,6 @@
             // 
             // updatebtn
             // 
-            this.updatebtn.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.updatebtn.BackColor = System.Drawing.Color.Transparent;
             this.updatebtn.BaseColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(28)))), ((int)(((byte)(28)))));
             this.updatebtn.BorderColor = System.Drawing.Color.Transparent;
@@ -102,10 +99,10 @@
             this.updatebtn.EnabledCalc = true;
             this.updatebtn.Font = new System.Drawing.Font("Candara", 15.75F, System.Drawing.FontStyle.Bold);
             this.updatebtn.ForeColor = System.Drawing.Color.White;
-            this.updatebtn.Location = new System.Drawing.Point(713, 368);
+            this.updatebtn.Location = new System.Drawing.Point(23, 17);
             this.updatebtn.Name = "updatebtn";
             this.updatebtn.OverColor = System.Drawing.Color.Black;
-            this.updatebtn.Size = new System.Drawing.Size(155, 45);
+            this.updatebtn.Size = new System.Drawing.Size(155, 41);
             this.updatebtn.TabIndex = 18;
             this.updatebtn.Text = "Update ";
             this.updatebtn.Click += new ReaLTaiizor.Util.FoxBase.ButtonFoxBase.ClickEventHandler(this.addbtn_Click);
@@ -117,12 +114,12 @@
             this.foxBigLabel6.ForeColor = System.Drawing.Color.White;
             this.foxBigLabel6.Line = ReaLTaiizor.Controls.FoxBigLabel.Direction.Bottom;
             this.foxBigLabel6.LineColor = System.Drawing.Color.Transparent;
-            this.foxBigLabel6.Location = new System.Drawing.Point(23, 41);
+            this.foxBigLabel6.Location = new System.Drawing.Point(184, 41);
             this.foxBigLabel6.Margin = new System.Windows.Forms.Padding(3, 3, 3, 1);
             this.foxBigLabel6.Name = "foxBigLabel6";
             this.foxBigLabel6.Size = new System.Drawing.Size(488, 28);
             this.foxBigLabel6.TabIndex = 19;
-            this.foxBigLabel6.Text = "Select a row and click the Update button to edit status and payment.";
+            this.foxBigLabel6.Text = "Select a row and click the Update button to perform the action.";
             // 
             // UnpaidJob
             // 
@@ -138,7 +135,6 @@
             this.Name = "UnpaidJob";
             this.ShowIcon = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.UnpaidJob_Load);
             this.materialCard1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.unpaidjobgrid)).EndInit();
